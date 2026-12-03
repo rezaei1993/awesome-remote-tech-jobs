@@ -44,25 +44,25 @@ Fresh **Remote** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Remote jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-02 03:58** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
+_Auto-updated · UTC **2026-12-03 08:42** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Ruby on Rails Full-Stack Engineer | archesys inc | United States | 2026-12-02 03:40 UTC | remote | [Apply](https://jaabz.com/jobs/278854-ruby-on-rails-full-stack-engineer) |
-| Remote Staff Software Engineer - Ruby on Rails, React, and AI Integration | CyberCoders | United States | 2026-12-02 03:40 UTC | remote | [Apply](https://jaabz.com/jobs/270023-remote-staff-sw-engineer-150-240k-ruby-rails-agentic-ai) |
-| Senior Data Engineer | faculty | — | 2026-12-02 03:39 UTC | remote | [Apply](https://jaabz.com/jobs/317988-senior-data-engineer) |
-| Software Engineer - Pipelines | supabase | — | 2026-12-02 03:34 UTC | remote | [Apply](https://jaabz.com/jobs/317993-software-engineer-pipelines) |
-| Senior Red Team Operator | Deloitte | United States | 2026-12-02 02:28 UTC | remote, visa | [Apply](https://jaabz.com/jobs/317982-senior-red-team-operator) |
-| Product Analyst - CRM & Lifecycle Marketing | medvidi | SERBIA | 2026-12-02 02:15 UTC | remote | [Apply](https://jaabz.com/jobs/317979-product-analyst-crm-lifecycle-marketing-core-track) |
-| Senior Data Engineer | fullstack | United States | 2026-12-02 02:14 UTC | remote | [Apply](https://jaabz.com/jobs/317980-senior-data-engineer-databricks-remote-usa) |
-| DevOps Engineer | Nigel Frank International | UNITED KINGDOM | 2026-12-02 01:32 UTC | remote | [Apply](https://jaabz.com/jobs/317933-senior-cloud-solutions-engineer-remote-cps60k) |
-| Senior 2D Artist (Slots) | Jobgether | SWITZERLAND | 2026-12-02 00:58 UTC | remote | [Apply](https://jaabz.com/jobs/317878-senior-2d-artist-slots) |
-| General Manager | CoVar | United States | 2026-12-02 00:44 UTC | remote, relocation | [Apply](https://jaabz.com/jobs/317892-general-manager-ai-test-evaluation-products) |
-| Human Resources Specialist | RailPros | United States | 2026-12-02 00:38 UTC | remote | [Apply](https://jaabz.com/jobs/317924-human-resources-specialist) |
-| Chief Technology Officer (Mobile app, M/F/D) | arise app | SERBIA | 2026-12-02 00:34 UTC | remote | [Apply](https://jaabz.com/jobs/317921-chief-technology-officer-mobile-app-mfd) |
-| Senior Quality Engineer - Computer Backup | backblaze | ARGENTINA | 2026-12-02 00:22 UTC | remote | [Apply](https://jaabz.com/jobs/317911-sr-quality-engineer) |
-| Senior Data Engineer | fullstack | United States | 2026-12-02 00:19 UTC | remote | [Apply](https://jaabz.com/jobs/317903-senior-data-engineer-databricks-remote-usa) |
-| Senior Flutter Engineer | fullstack | United States | 2026-12-01 23:49 UTC | remote | [Apply](https://jaabz.com/jobs/317863-senior-flutter-engineer-ios-android-remote-india) |
+| Senior Product Manager – Taxes and Duties | Jobgether | GERMANY | 2026-12-03 08:10 UTC | remote | [Apply](https://jaabz.com/jobs/318968-senior-product-manager-taxes-and-duties) |
+| Senior Product Manager – Taxes and Duties | Jobgether | PORTUGAL | 2026-12-03 08:08 UTC | remote | [Apply](https://jaabz.com/jobs/318969-senior-product-manager-taxes-and-duties) |
+| Senior Product Manager – Taxes and Duties | Jobgether | SWITZERLAND | 2026-12-03 08:06 UTC | remote | [Apply](https://jaabz.com/jobs/318970-senior-product-manager-taxes-and-duties) |
+| Senior Product Manager – Taxes and Duties | Jobgether | NETHERLANDS | 2026-12-03 08:05 UTC | remote | [Apply](https://jaabz.com/jobs/318971-senior-product-manager-taxes-and-duties) |
+| Senior Software Test Engineer I | Jobgether | United States | 2026-12-03 07:59 UTC | remote | [Apply](https://jaabz.com/jobs/318976-senior-software-test-engineer-i-contractor) |
+| Test Automation Engineer (Cypress Specialist) | Jobgether | LUXEMBOURG | 2026-12-03 07:51 UTC | remote | [Apply](https://jaabz.com/jobs/318983-test-automation-engineer-cypress-specialist) |
+| Founding Engineer, Inference | Jobgether | FRANCE | 2026-12-03 07:40 UTC | remote, visa | [Apply](https://jaabz.com/jobs/319063-founding-engineer-inference) |
+| AppSec Engineer | BairesDev | COLOMBIA | 2026-12-03 07:39 UTC | remote | [Apply](https://jaabz.com/jobs/319057-proposal-manager-preappsec-engineer-remote-worksales-remote-work) |
+| Founding Engineer, Speech Model Training | Jobgether | BRAZIL | 2026-12-03 07:38 UTC | remote, visa | [Apply](https://jaabz.com/jobs/319058-founding-engineer-speech-model-training) |
+| Founding Engineer - Speech Model Training | Jobgether | PORTUGAL | 2026-12-03 07:37 UTC | remote, visa | [Apply](https://jaabz.com/jobs/319059-founding-engineer-speech-model-training) |
+| QA Analyst (WFH, Full-Time) | talenthop | United States | 2026-12-03 07:31 UTC | remote | [Apply](https://jaabz.com/jobs/315635-qa-analyst-wfh-full-time) |
+| Growth Data Scientist | Trust In SODA | United States | 2026-12-03 07:27 UTC | remote, visa | [Apply](https://jaabz.com/jobs/319049-growth-data-scientist) |
+| Senior Software Engineer (Java) | Binance | SINGAPORE | 2026-12-03 07:00 UTC | remote | [Apply](https://jaabz.com/jobs/319017-senior-java-backend-engineer-for-payments-fx-remote) |
+| Senior Product Manager, Organizational Units | Vanta | United States | 2026-12-03 06:58 UTC | remote | [Apply](https://jaabz.com/jobs/319032-senior-product-manager-organizational-units) |
+| Senior Product Marketing Manager | n8n | GERMANY | 2026-12-03 06:37 UTC | remote | [Apply](https://jaabz.com/jobs/319005-head-of-product-marketing-remote-europe) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
