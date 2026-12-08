@@ -44,25 +44,11 @@ Fresh **Remote** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Remote jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-07 20:31** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
+_Auto-updated · UTC **2026-12-08 19:19** · showing **0** of 0 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Test Automation Engineer (API & UI) | BairesDev | BOLIVIA | 2026-12-07 20:31 UTC | remote | [Apply](https://jaabz.com/jobs/322000-test-automation-engineer-api-ui-remote-work) |
-| Manual QA Analyst (Cypress & Postman) | BairesDev | ARGENTINA | 2026-12-07 20:30 UTC | remote | [Apply](https://jaabz.com/jobs/322001-manual-qa-analyst-cypress-postman-remote-work) |
-| Web3 Engineer - Remote Work | BairesDev | VENEZUELA | 2026-12-07 20:29 UTC | remote | [Apply](https://jaabz.com/jobs/271639-web3-engineer-remote-work) |
-| CI/CD Engineer | BairesDev | LATIN AMERICA | 2026-12-07 20:19 UTC | remote | [Apply](https://jaabz.com/jobs/321935-cicd-engineer-remote-work) |
-| DevEx Engineer | BairesDev | LATIN AMERICA | 2026-12-07 20:18 UTC | remote | [Apply](https://jaabz.com/jobs/321951-devex-engineer-remote-work) |
-| Junior React Engineer | BairesDev | ECUADOR | 2026-12-07 20:17 UTC | remote | [Apply](https://jaabz.com/jobs/321952-junior-react-engineer-remote-work) |
-| Senior Lifecycle Marketing Manager | Hostinger | LITHUANIA | 2026-12-07 20:07 UTC | remote | [Apply](https://jaabz.com/jobs/321984-lifecycle-marketing-specialist) |
-| BI Engineer | BairesDev | ECUADOR | 2026-12-07 20:04 UTC | remote | [Apply](https://jaabz.com/jobs/321981-bi-engineer-remote-work) |
-| Azure Data Architect | BairesDev | BRAZIL | 2026-12-07 20:03 UTC | remote | [Apply](https://jaabz.com/jobs/321982-azure-data-architect-remote-work) |
-| DevOps Engineer (Terraform & Ansible) | BairesDev | BRAZIL | 2026-12-07 20:02 UTC | remote | [Apply](https://jaabz.com/jobs/321954-devops-engineer-terraform-ansible-remote-work) |
-| BI Developer (Power BI & Power Platform) | BairesDev | CHILE | 2026-12-07 19:57 UTC | remote | [Apply](https://jaabz.com/jobs/321973-bi-developer-power-bi-power-platform-remote-work) |
-| Senior Product Manager – Finance | Easyship | PORTUGAL | 2026-12-07 19:52 UTC | remote | [Apply](https://jaabz.com/jobs/321963-senior-product-manager-finance) |
-| Cloud Engineer (GCP) - Remote Work | BairesDev | BELARUS | 2026-12-07 19:42 UTC | remote | [Apply](https://jaabz.com/jobs/271653-cloud-engineer-gcp-remote-work) |
-| Mid-Level Cloud Engineer (GCP, Terraform) - Remote Work | BairesDev | PERU | 2026-12-07 19:38 UTC | remote | [Apply](https://jaabz.com/jobs/316651-mid-level-cloud-engineer-gcp-terraform-remote-work) |
-| UX Designer (Figma & Mobile Apps) | BairesDev | BRAZIL | 2026-12-07 19:23 UTC | remote | [Apply](https://jaabz.com/jobs/321921-ux-designer-figma-mobile-apps-remote-work) |
+| _No matching jobs in today's digest_ | — | — | — | — | [Jaabz](https://jaabz.com) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
