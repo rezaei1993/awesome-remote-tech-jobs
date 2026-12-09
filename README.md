@@ -44,11 +44,25 @@ Fresh **Remote** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Remote jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-08 19:19** · showing **0** of 0 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
+_Auto-updated · UTC **2026-12-09 22:06** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| _No matching jobs in today's digest_ | — | — | — | — | [Jaabz](https://jaabz.com) |
+| Mobile Engineer (Android) - Remote | BairesDev | PERU | 2026-12-09 22:00 UTC | remote | [Apply](https://jaabz.com/jobs/323914-mobile-engineer-android-remote-work-ref303426) |
+| Paid Search & Local SEO Specialist (Remote - Latin America) | hireboost | LATIN AMERICA | 2026-12-09 21:37 UTC | remote | [Apply](https://jaabz.com/jobs/323902-seo-google-ads-specialist) |
+| Remote UI/UX Designer (Full-Time) | innovaft | FAROE ISLANDS | 2026-12-09 21:22 UTC | remote | [Apply](https://jaabz.com/jobs/323897-uiux-designer) |
+| Senior JavaScript Developer (UI Bakery, React, Node.js) – Remote Contract | Andela | LATIN AMERICA | 2026-12-09 21:10 UTC | remote | [Apply](https://jaabz.com/jobs/323891-senior-javascript-developer-a-ui-bakery-platform) |
+| Software Engineer (Games) - Unity/Unreal Engine | BairesDev | — | 2026-12-09 21:09 UTC | remote | [Apply](https://jaabz.com/jobs/323892-software-engineer-games-remote-work) |
+| Unity Software Engineer | BairesDev | BRAZIL | 2026-12-09 21:06 UTC | remote | [Apply](https://jaabz.com/jobs/275324-software-engineer-unity-remote-work) |
+| Unreal Engine Software Engineer | BairesDev | BRAZIL | 2026-12-09 21:06 UTC | remote | [Apply](https://jaabz.com/jobs/278184-software-engineer-unreal-engine-remote-work) |
+| Site Reliability Engineer (AWS & EKS) - Remote | BairesDev | — | 2026-12-09 21:05 UTC | remote | [Apply](https://jaabz.com/jobs/323879-site-reliability-engineer-aws-eks-remote-work) |
+| WordPress Developer (Remote) | techfynite | United States | 2026-12-09 21:04 UTC | remote | [Apply](https://jaabz.com/jobs/323882-wordpress-developer) |
+| Senior Ruby & Ruby on Rails Engineer (Remote) | BairesDev | MEXICO | 2026-12-09 21:03 UTC | remote | [Apply](https://jaabz.com/jobs/323880-senior-ruby-ruby-on-rails-engineer-remote-work) |
+| Middle Full Stack Developer (Java/TypeScript/React) - Remote (Colombia) | Blossom | COLOMBIA | 2026-12-09 20:36 UTC | remote | [Apply](https://jaabz.com/jobs/323865-full-stack-developer) |
+| Android Mobile Developer (Remote) | BairesDev | VENEZUELA | 2026-12-09 19:53 UTC | remote | [Apply](https://jaabz.com/jobs/323850-android-mobile-developer-remote-work-ref312440) |
+| Senior Blockchain Software Engineer | BairesDev | MEXICO | 2026-12-09 19:34 UTC | remote | [Apply](https://jaabz.com/jobs/280161-software-engineer-blockchain-remote-work) |
+| Head of Marketing (Remote) | viva talent | MEXICO | 2026-12-09 19:27 UTC | remote | [Apply](https://jaabz.com/jobs/322657-head-of-marketing-remote) |
+| Senior Data Platform Architect (AWS) | BairesDev | BRAZIL | 2026-12-09 19:25 UTC | remote | [Apply](https://jaabz.com/jobs/323820-senior-data-platform-architect-aws-remote-work) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
