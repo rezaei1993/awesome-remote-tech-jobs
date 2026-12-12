@@ -44,11 +44,25 @@ Fresh **Remote** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Remote jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-10 23:45** · showing **0** of 0 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
+_Auto-updated · UTC **2026-12-12 00:11** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| _No matching jobs in today's digest_ | — | — | — | — | [Jaabz](https://jaabz.com) |
+| Mobile Engineer (Android & Native iOS) - Remote, Project-Based | fullstack | United States | 2026-12-11 23:56 UTC | remote | [Apply](https://jaabz.com/jobs/325539-mobile-engineer-native-ios-android-remote-latin-america) |
+| Mobile Engineer (Android & Native iOS) - Remote, Project-Based | fullstack | United States | 2026-12-11 23:51 UTC | remote | [Apply](https://jaabz.com/jobs/325532-mobile-engineer-native-ios-android-remote-latin-america) |
+| Senior/Mid-Senior Level Software Engineer (Ruby/Rails or Python/Django) - AI & Product Development | CyberCoders | United State | 2026-12-11 22:44 UTC | remote | [Apply](https://jaabz.com/jobs/286830-remote-sr-or-staff-engineer-150-230k) |
+| Product Manager - AI-Powered Investigation Experience (Canvas & Agentic AI) | honeycomb | — | 2026-12-11 22:25 UTC | remote | [Apply](https://jaabz.com/jobs/325460-staff-product-manager) |
+| Senior/Staff Golang Developer - GraphQL Federation Router (Open-Source) | wundergraph | EMEA | 2026-12-11 21:59 UTC | remote | [Apply](https://jaabz.com/jobs/325433-seniorstaff-software-engineer-emea) |
+| CRM Manager | standard ecom | FRANCE | 2026-12-11 20:43 UTC | remote | [Apply](https://jaabz.com/jobs/283435-crm-manager-cdi-full-remote) |
+| MySQL Product Marketing Manager (Remote) | percona | POLAND | 2026-12-11 20:26 UTC | remote | [Apply](https://jaabz.com/jobs/325374-product-marketing-manager-mysql-remote) |
+| React.js Developer (Full-time, Remote) | Stadium | United States | 2026-12-11 19:31 UTC | remote | [Apply](https://jaabz.com/jobs/325333-javascript-developer-react-js) |
+| Frontend Developer (Angular) - Remote | BairesDev | United States | 2026-12-11 19:26 UTC | remote | [Apply](https://jaabz.com/jobs/325324-frontend-developer) |
+| Angular Developer | Gruppo Informet | ITALY | 2026-12-11 19:22 UTC | remote | [Apply](https://jaabz.com/jobs/279676-specialisti-angular) |
+| Remote Staff Software Engineer - Ruby on Rails, React, and AI Integration | CyberCoders | United States | 2026-12-11 19:22 UTC | remote | [Apply](https://jaabz.com/jobs/270023-remote-staff-sw-engineer-150-240k-ruby-rails-agentic-ai) |
+| Chief Technology, Product & AI Officer (100% Remote) | high-revenue, fast-growing international tech and digital economy company (name not specified) | MALAYSIA | 2026-12-11 17:43 UTC | remote | [Apply](https://jaabz.com/jobs/325251-chief-technology-product-ai-leadership) |
+| DevOps Engineer (Build & Release Pipelines) - Remote | qloc | POLAND | 2026-12-11 17:31 UTC | remote, visa | [Apply](https://jaabz.com/jobs/325235-build-and-release-engineer) |
+| VP of Marketing (Global) | acceleration partners | UNITED KINGDOM | 2026-12-11 16:54 UTC | remote | [Apply](https://jaabz.com/jobs/325215-vice-president-marketing) |
+| Principal NLP Engineer (LLM Optimization & Training) | joi ai | CYPRUS | 2026-12-11 16:39 UTC | remote | [Apply](https://jaabz.com/jobs/325205-principal-nlp-engineer) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
