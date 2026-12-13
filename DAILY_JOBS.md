@@ -1,18 +1,54 @@
 # Daily Remote Tech Jobs from Jaabz
 
-_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2026-12-12 22:55**_
+_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2026-12-13 22:36**_
 
 Browse more: [Remote hub](https://jaabz.com/jobs/remote)
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
+| Web Designer (AI-First Design) | Hostinger | LITHUANIA | 2026-12-13 22:08 UTC | remote | [Apply](https://jaabz.com/jobs/326589-web-designer-ai-native) |
+| Technical Product Manager, P2P Core (100% Remote) | tether operations limited | INDIA | 2026-12-13 21:38 UTC | remote | [Apply](https://jaabz.com/jobs/326570-technical-product-manager-p2p-core-100-remote) |
+| Staff AI Engineer - Grafana AI/ML (Remote) | Grafana Labs | IRELAND | 2026-12-13 21:18 UTC | remote | [Apply](https://jaabz.com/jobs/326562-senior-ai-engineer-grafana-aiml) |
+| Product Manager - In-Person Giving (Remote) | Fundraise Up | TüRKIYE | 2026-12-13 19:47 UTC | remote | [Apply](https://jaabz.com/jobs/326533-senior-product-manager-in-person-giving) |
+| Remote Staff Software Engineer - Ruby on Rails, React, and AI Integration | CyberCoders | United States | 2026-12-13 18:24 UTC | remote | [Apply](https://jaabz.com/jobs/270023-remote-staff-sw-engineer-150-240k-ruby-rails-agentic-ai) |
+| Software Engineer, Observability - Logging (Remote) | supabase | SINGAPORE | 2026-12-13 18:04 UTC | remote | [Apply](https://jaabz.com/jobs/326483-software-engineer-observability-logging-japan-singapore) |
+| Director of Growth Marketing (Remote - LATAM) | viva talent | MEXICO | 2026-12-13 16:17 UTC | remote | [Apply](https://jaabz.com/jobs/326449-marketing-director-remote) |
+| Head of Marketing (SEO & Growth) | viva talent | BRAZIL | 2026-12-13 16:06 UTC | remote | [Apply](https://jaabz.com/jobs/314335-head-of-marketing-seo-growth) |
+| Head of Marketing (Remote) | viva talent | MEXICO | 2026-12-13 16:06 UTC | remote | [Apply](https://jaabz.com/jobs/322657-head-of-marketing-remote) |
+| Product Marketing Manager (Fully Remote) | Haystack | CANADA | 2026-12-13 15:46 UTC | remote | [Apply](https://jaabz.com/jobs/326441-product-marketing-manager) |
+| Senior Backend Software Engineer (AI-Assisted Development) | talenthop | United State | 2026-12-13 14:40 UTC | remote | [Apply](https://jaabz.com/jobs/289042-software-engineer) |
+| DevOps Engineer | KRIMDA | SPAIN | 2026-12-13 14:05 UTC | remote | [Apply](https://jaabz.com/jobs/326400-senior-cloud-native-platform-engineer) |
+| Forward Deployed Engineer (AI/ML, Data, and Software Engineering) - Full-Time | fullstack | BRAZIL | 2026-12-13 12:39 UTC | remote | [Apply](https://jaabz.com/jobs/326381-junior-forward-deployed-ai-engineer-aiml-data-track-remote-latin-america) |
+| Director of Growth Marketing (Remote - LATAM) | viva talent | GUATEMALA | 2026-12-13 12:21 UTC | remote | [Apply](https://jaabz.com/jobs/326376-head-of-marketing) |
+| Senior SEO Specialist (Local & AI Search) - Remote (India) | Mediboost | AUSTRALIA | 2026-12-13 12:20 UTC | remote | [Apply](https://jaabz.com/jobs/326377-senior-seo-specialist-local-seo-ai-search) |
+| Senior Software Engineer (Strategic Projects) – AI-Native Development & Production Hardening | Tailscale | CANADA | 2026-12-13 11:18 UTC | remote | [Apply](https://jaabz.com/jobs/326349-software-engineer-strategic-projects) |
+| Senior Frontend React Engineer (Family Law Tech) | talenthop | United States | 2026-12-13 11:03 UTC | remote | [Apply](https://jaabz.com/jobs/279836-senior-frontend-react-engineer) |
+| Principal Software Engineer (Backend) - Remote | jobget | United States | 2026-12-13 10:38 UTC | remote | [Apply](https://jaabz.com/jobs/326338-principal-software-engineer-us) |
+| Security Engineer - DevSecOps & CI/CD Pipeline (Remote, US) | cisco | United States | 2026-12-13 10:11 UTC | remote, visa | [Apply](https://jaabz.com/jobs/326334-security-engineer-remote-2032162) |
+| Forward Deployed Engineer (AI/ML, Data, and Software Engineering) - Full-Time | fullstack | BRAZIL | 2026-12-13 07:12 UTC | remote | [Apply](https://jaabz.com/jobs/326297-junior-forward-deployed-ai-engineer-aiml-data-track-remote-latin-america) |
+| Remote PPC / SEM Specialist | Coalition Technologies | United States | 2026-12-13 07:02 UTC | remote | [Apply](https://jaabz.com/jobs/326292-ppc-sem-specialist) |
+| IT Security Analyst (GDPR Compliance) - Remote (Germany) | northline assembly | GERMANY | 2026-12-13 05:51 UTC | remote | [Apply](https://jaabz.com/jobs/326258-it-security-analyst) |
+| Executive Partner, CHRO Advisory (Remote) | Gartner | United States | 2026-12-13 05:07 UTC | remote | [Apply](https://jaabz.com/jobs/326247-executive-partner-chief-human-resources-officer-advisory-and-counsel) |
+| Mobile Engineer (Android & Native iOS) - Remote, Project-Based | fullstack | United States | 2026-12-13 05:03 UTC | remote | [Apply](https://jaabz.com/jobs/326245-mobile-engineer-native-ios-android-remote-latin-america) |
+| Global Scientific Talent – Overseas Talent Program (Innovation, Young, or Postdoctoral Track) | jiangsu surun talent development group co., ltd. | AUSTRALIA | 2026-12-13 04:59 UTC | remote | [Apply](https://jaabz.com/jobs/287083-scientist) |
+| Full-Stack Engineer (User Management) - Solana Infrastructure | helius | United States | 2026-12-13 03:33 UTC | remote | [Apply](https://jaabz.com/jobs/326225-full-stack-engineer-data-platform) |
+| Technical Test Engineer (Remote) - Federal Government Project | talenthop | United States | 2026-12-13 02:08 UTC | remote | [Apply](https://jaabz.com/jobs/326211-technical-test-engineer) |
+| Performance Marketer | GrowthAssistant | LATIN AMERICA | 2026-12-13 02:05 UTC | remote | [Apply](https://jaabz.com/jobs/320528-performance-marketer-latam-remote) |
+| Data Analyst (Remote) - Whipl | whipl | INDIA | 2026-12-13 01:59 UTC | remote | [Apply](https://jaabz.com/jobs/326206-data-analyst) |
+| Mobile Engineer (Android & Native iOS) - Full-Time Remote | fullstack | United States | 2026-12-13 01:49 UTC | remote | [Apply](https://jaabz.com/jobs/326203-mobile-engineer-native-ios-android-remote-latin-america) |
+| Senior/Mid-Senior Level Software Engineer (Ruby/Rails or Python/Django) - AI & Product Development | CyberCoders | United State | 2026-12-13 01:14 UTC | remote | [Apply](https://jaabz.com/jobs/286830-remote-sr-or-staff-engineer-150-230k) |
+| Mobile Engineer (Android & Native iOS) - FullStack | fullstack | COLOMBIA | 2026-12-13 00:15 UTC | remote | [Apply](https://jaabz.com/jobs/326173-mobile-engineer-native-ios-android-remote-colombia) |
+| Mobile Engineer (Android & Native iOS) - Remote, Project-Based | fullstack | United States | 2026-12-13 00:14 UTC | remote | [Apply](https://jaabz.com/jobs/326175-mobile-engineer-native-ios-android-remote-latin-america) |
+| Lead Product Analyst, AI Products (Remote) | HighLevel | INDIA | 2026-12-12 23:49 UTC | remote | [Apply](https://jaabz.com/jobs/326151-lead-product-data-analyst-ai-products) |
+| Product Manager - Viral Growth (Fully Remote) | symmetry | SPAIN | 2026-12-12 23:37 UTC | remote | [Apply](https://jaabz.com/jobs/326148-growth-product-manager) |
+| DTC Performance Designer (Graphic Design, Remote) | GrowthAssistant | LATIN AMERICA | 2026-12-12 23:25 UTC | remote | [Apply](https://jaabz.com/jobs/326140-dtc-performance-designer-latam-remote) |
+| Graphic Designer (Remote) | GrowthAssistant | PHILIPPINES | 2026-12-12 23:24 UTC | remote | [Apply](https://jaabz.com/jobs/315559-graphic-designer-philippines-remote) |
+| AI Native Motion Designer | GrowthAssistant | LATIN AMERICA | 2026-12-12 23:24 UTC | remote | [Apply](https://jaabz.com/jobs/312019-ai-native-motion-designer-w-300-sign-on-bonus-latam-remote) |
+| Senior Full Stack .NET Developer (Remote) - Enterprise Application Modernization & Accessibility Compliance | talenthop | United States | 2026-12-12 23:14 UTC | remote | [Apply](https://jaabz.com/jobs/326130-net-developer) |
 | Senior Backend Software Engineer (Fintech, Distributed Systems) | talenthop | United States | 2026-12-12 21:57 UTC | remote, visa | [Apply](https://jaabz.com/jobs/274705-senior-software-engineer) |
 | Senior QA Engineer (Mobile In-App Purchases & Subscriptions) | talenthop | United States | 2026-12-12 21:55 UTC | remote | [Apply](https://jaabz.com/jobs/326107-senior-qa-engineer) |
 | QA Analyst (WFH, Full-Time) | talenthop | United States | 2026-12-12 21:51 UTC | remote | [Apply](https://jaabz.com/jobs/315635-qa-analyst-wfh-full-time) |
 | Senior Email Marketing Account Strategist (E-Commerce) | mailody gmbh | GERMANY | 2026-12-12 21:51 UTC | remote | [Apply](https://jaabz.com/jobs/273072-e-mail-marketing-crm-manager-100-remote-dwm) |
-| Head of Marketing (SEO & Growth) | viva talent | BRAZIL | 2026-12-12 21:48 UTC | remote | [Apply](https://jaabz.com/jobs/314335-head-of-marketing-seo-growth) |
-| Senior/Mid-Senior Level Software Engineer (Ruby/Rails or Python/Django) - AI & Product Development | CyberCoders | United State | 2026-12-12 21:04 UTC | remote | [Apply](https://jaabz.com/jobs/286830-remote-sr-or-staff-engineer-150-230k) |
-| Remote Staff Software Engineer - Ruby on Rails, React, and AI Integration | CyberCoders | United States | 2026-12-12 21:04 UTC | remote | [Apply](https://jaabz.com/jobs/270023-remote-staff-sw-engineer-150-240k-ruby-rails-agentic-ai) |
 | Mobile Engineer (Android & Native iOS) - FullStack | fullstack | COLOMBIA | 2026-12-12 19:59 UTC | remote | [Apply](https://jaabz.com/jobs/326043-mobile-engineer-native-ios-android-remote-colombia) |
 | Director of Growth Marketing (Remote - LATAM) | viva talent | MEXICO | 2026-12-12 19:30 UTC | remote | [Apply](https://jaabz.com/jobs/326021-marketing-director-remote) |
 | Forward Deployed Engineer (AI Application Engineering) - FullStack | fullstack | ECUADOR | 2026-12-12 19:07 UTC | remote | [Apply](https://jaabz.com/jobs/326012-junior-forward-deployed-ai-engineer-application-engineering-remote-latin-america) |
@@ -22,7 +58,6 @@ Browse more: [Remote hub](https://jaabz.com/jobs/remote)
 | Senior DevOps Engineer (Platform & AI Infrastructure) - Remote | orbitant | SPAIN | 2026-12-12 18:11 UTC | remote | [Apply](https://jaabz.com/jobs/273055-devops-engineer) |
 | Software Engineer, ChessKid (Remote) | chess.com | — | 2026-12-12 17:26 UTC | remote | [Apply](https://jaabz.com/jobs/325937-software-engineer-chesskid) |
 | Senior QA Engineering Services Provider (Contract) – European Athletics | european athletics | SWITZERLAND | 2026-12-12 16:42 UTC | remote | [Apply](https://jaabz.com/jobs/325932-senior-qa-engineer) |
-| Head of Marketing (Remote) | viva talent | MEXICO | 2026-12-12 16:12 UTC | remote | [Apply](https://jaabz.com/jobs/322657-head-of-marketing-remote) |
 | Mobile Engineer (Android & Native iOS) - Remote, Project-Based | fullstack | United States | 2026-12-12 13:47 UTC | remote | [Apply](https://jaabz.com/jobs/325853-mobile-engineer-native-ios-android-remote-latin-america) |
 | Mobile Engineer (Android & Native iOS) - FullStack | fullstack | COLOMBIA | 2026-12-12 13:41 UTC | remote | [Apply](https://jaabz.com/jobs/325852-mobile-engineer-native-ios-android-remote-colombia) |
 | Senior Microsoft Dynamics 365 F&O & Power Apps Developer (Sales Order Management) | teamstation ai | COLOMBIA | 2026-12-12 13:25 UTC | remote | [Apply](https://jaabz.com/jobs/325846-senior-microsoft-dynamics-365-fo-power-apps-developer-mx-col-braz) |
@@ -46,41 +81,6 @@ Browse more: [Remote hub](https://jaabz.com/jobs/remote)
 | CRM Manager | standard ecom | FRANCE | 2026-12-11 20:43 UTC | remote | [Apply](https://jaabz.com/jobs/283435-crm-manager-cdi-full-remote) |
 | MySQL Product Marketing Manager (Remote) | percona | POLAND | 2026-12-11 20:26 UTC | remote | [Apply](https://jaabz.com/jobs/325374-product-marketing-manager-mysql-remote) |
 | React.js Developer (Full-time, Remote) | Stadium | United States | 2026-12-11 19:31 UTC | remote | [Apply](https://jaabz.com/jobs/325333-javascript-developer-react-js) |
-| Frontend Developer (Angular) - Remote | BairesDev | United States | 2026-12-11 19:26 UTC | remote | [Apply](https://jaabz.com/jobs/325324-frontend-developer) |
-| Angular Developer | Gruppo Informet | ITALY | 2026-12-11 19:22 UTC | remote | [Apply](https://jaabz.com/jobs/279676-specialisti-angular) |
-| Chief Technology, Product & AI Officer (100% Remote) | high-revenue, fast-growing international tech and digital economy company (name not specified) | MALAYSIA | 2026-12-11 17:43 UTC | remote | [Apply](https://jaabz.com/jobs/325251-chief-technology-product-ai-leadership) |
-| DevOps Engineer (Build & Release Pipelines) - Remote | qloc | POLAND | 2026-12-11 17:31 UTC | remote, visa | [Apply](https://jaabz.com/jobs/325235-build-and-release-engineer) |
-| VP of Marketing (Global) | acceleration partners | UNITED KINGDOM | 2026-12-11 16:54 UTC | remote | [Apply](https://jaabz.com/jobs/325215-vice-president-marketing) |
-| Principal NLP Engineer (LLM Optimization & Training) | joi ai | CYPRUS | 2026-12-11 16:39 UTC | remote | [Apply](https://jaabz.com/jobs/325205-principal-nlp-engineer) |
-| Cloud Engineer (GCP, Terraform) - Remote | BairesDev | UKRAINE | 2026-12-11 16:27 UTC | remote | [Apply](https://jaabz.com/jobs/325198-cloud-engineer-gcp-terraform-remote-work) |
-| Cloud Engineer (GCP, Terraform) - Remote | BairesDev | BOLIVIA | 2026-12-11 16:25 UTC | remote | [Apply](https://jaabz.com/jobs/325194-cloud-engineer-gcp-terraform-remote-work) |
-| Senior Product Designer (Remote) | RemoFirst | UNITED KINGDOM | 2026-12-11 16:08 UTC | remote | [Apply](https://jaabz.com/jobs/325185-senior-product-designer) |
-| Senior Rust Engineer | kake | POLAND | 2026-12-11 15:18 UTC | remote | [Apply](https://jaabz.com/jobs/263183-senior-rust-engineer-remote) |
-| Applied Scientist — Machine Learning (Contract, Remote) | micro1 | ETHIOPIA | 2026-12-11 15:07 UTC | remote | [Apply](https://jaabz.com/jobs/325132-applied-scientists-machine-learning) |
-| Full-Stack Engineer (TypeScript, GraphQL, Rust) – Remote (Global) | Railway | — | 2026-12-11 14:53 UTC | remote | [Apply](https://jaabz.com/jobs/325143-senior-full-stack-engineer-product) |
-| Senior Product Manager II, Payroll Calculation & Experience (AI & Fintech) | Wrapbook | CANADA | 2026-12-11 14:52 UTC | remote | [Apply](https://jaabz.com/jobs/325144-senior-product-manager-ii-payroll-calculation-experience) |
-| Competitive Data Scientist (Kaggle) - Contract | micro1 | ETHIOPIA | 2026-12-11 14:51 UTC | remote | [Apply](https://jaabz.com/jobs/325136-competitive-data-scientist-kaggle) |
-| Backend/Full-Stack Engineer - Claims, Billing, and Logistics Integrations (Remote) | micro1 | ETHIOPIA | 2026-12-11 14:49 UTC | remote | [Apply](https://jaabz.com/jobs/325138-workflows-and-integrations-swe) |
-| SRE Lead Engineer - Blockchain Infrastructure (Fully Remote) | g talent | JAPAN | 2026-12-11 12:59 UTC | remote | [Apply](https://jaabz.com/jobs/325095-asenior-sreaflextime-fully-remote-work-blockchain-based-next-gen-financial-infrastructure-kubernetes-terraform-in-production-japanese-n1-level) |
-| Chief Solutions Architect - x402 Foundation (Payments & Blockchain) | the linux foundation (x402 foundation) | United States | 2026-12-11 12:53 UTC | remote | [Apply](https://jaabz.com/jobs/325092-chief-solutions-architect-x402-foundation) |
-| Lead Backend Engineer (Golang) – Blockchain Financial Systems | g talent | JAPAN | 2026-12-11 12:52 UTC | remote | [Apply](https://jaabz.com/jobs/325090-alead-backend-engineer-goaflextime-fully-remote-work-blockchain-based-next-gen-financial-infrastructure-go-in-production-5-years-backend-japanese-n1-level) |
-| AI Implementation Engineer (Law Firm Automation) | digikimolia | GREECE | 2026-12-11 12:51 UTC | remote | [Apply](https://jaabz.com/jobs/325091-ai-implementation-engineer) |
-| Test Manager, Healthcare Payer (Remote-US) | UST | United States | 2026-12-11 12:38 UTC | remote | [Apply](https://jaabz.com/jobs/325084-test-manager-healthcare-payer) |
-| Head of AI & Data Science (Remote) | Hotel Trader | INDIA | 2026-12-11 12:19 UTC | remote | [Apply](https://jaabz.com/jobs/325077-head-of-artificial-intelligence) |
-| DevOps Engineer (Remote) - Cloud & Infrastructure Automation | covergo | ARGENTINA | 2026-12-11 10:52 UTC | remote | [Apply](https://jaabz.com/jobs/325021-senior-cloud-infrastructure-engineer-fully-remote) |
-| Android Engineer (Fully Remote) | talenthop | United States | 2026-12-11 09:50 UTC | remote | [Apply](https://jaabz.com/jobs/325006-android-engineer-remote) |
-| Senior/Staff Platform Engineer (Infrastructure & Security) | altera ai, inc. | United States | 2026-12-11 08:54 UTC | remote | [Apply](https://jaabz.com/jobs/324984-software-engineer-platform-infrastructure-aws) |
-| Product Owner / Game Designer (Crash & Instant Games) - Remote | Jobgether | AUSTRALIA | 2026-12-11 08:09 UTC | remote | [Apply](https://jaabz.com/jobs/324973-product-owner-game-designer-crash-instant-games-only) |
-| Implementation Consultant, Audit (EMEA) | Fieldguide | — | 2026-12-11 07:33 UTC | remote | [Apply](https://jaabz.com/jobs/324949-senior-implementation-consultant-emea) |
-| Senior Data Engineer (Healthcare Data & Research) | our future health uk | UNITED KINGDOM | 2026-12-11 04:30 UTC | remote | [Apply](https://jaabz.com/jobs/286429-senior-data-engineer) |
-| Remote Entry-Level Graphic Designer (UI/UX) - Fully Remote | hiredbuddy | CANADA | 2026-12-11 04:15 UTC | remote | [Apply](https://jaabz.com/jobs/292221-graphic-designer) |
-| Senior Platform & Infrastructure Engineer (AI Training Orchestration) | Prime Intellect | United State | 2026-12-11 03:56 UTC | remote, visa, relocation | [Apply](https://jaabz.com/jobs/286006-member-of-technical-staff-training-platform) |
-| Senior Android Engineer (Kotlin + BLE) - Remote | BairesDev | BRAZIL | 2026-12-11 02:00 UTC | remote | [Apply](https://jaabz.com/jobs/324835-android-kotlin-senior-engineer-remote-work) |
-| Security Engineer (Hands-on) - Cloud, AppSec, and GRC | CoinPayments | ROMANIA | 2026-12-11 01:36 UTC | remote | [Apply](https://jaabz.com/jobs/324824-senior-security-engineer) |
-| Mid-Level Mobile Developer (Android & iOS) - Remote | fullstack | United States | 2026-12-11 00:14 UTC | remote | [Apply](https://jaabz.com/jobs/324782-mid-level-mobile-developer-android-ios-remote-latin-america) |
-| AI and Process Automation Specialist (Fully Remote) | avana companies | INDIA | 2026-12-11 00:06 UTC | remote | [Apply](https://jaabz.com/jobs/324778-ai-and-process-automation-specialist) |
-| SEO Specialist (Remote) | digital spice | SERBIA | 2026-12-10 23:51 UTC | remote | [Apply](https://jaabz.com/jobs/324774-seo-specialist-remote-full-time) |
-| WordPress Developer (Remote) | techfynite | United States | 2026-12-10 23:05 UTC | remote | [Apply](https://jaabz.com/jobs/324743-wordpress-developer) |
 
 ## About this file
 
