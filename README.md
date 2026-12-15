@@ -44,25 +44,25 @@ Fresh **Remote** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Remote jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-13 22:36** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
+_Auto-updated · UTC **2026-12-15 03:13** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Web Designer (AI-First Design) | Hostinger | LITHUANIA | 2026-12-13 22:08 UTC | remote | [Apply](https://jaabz.com/jobs/326589-web-designer-ai-native) |
-| Technical Product Manager, P2P Core (100% Remote) | tether operations limited | INDIA | 2026-12-13 21:38 UTC | remote | [Apply](https://jaabz.com/jobs/326570-technical-product-manager-p2p-core-100-remote) |
-| Staff AI Engineer - Grafana AI/ML (Remote) | Grafana Labs | IRELAND | 2026-12-13 21:18 UTC | remote | [Apply](https://jaabz.com/jobs/326562-senior-ai-engineer-grafana-aiml) |
-| Product Manager - In-Person Giving (Remote) | Fundraise Up | TüRKIYE | 2026-12-13 19:47 UTC | remote | [Apply](https://jaabz.com/jobs/326533-senior-product-manager-in-person-giving) |
-| Remote Staff Software Engineer - Ruby on Rails, React, and AI Integration | CyberCoders | United States | 2026-12-13 18:24 UTC | remote | [Apply](https://jaabz.com/jobs/270023-remote-staff-sw-engineer-150-240k-ruby-rails-agentic-ai) |
-| Software Engineer, Observability - Logging (Remote) | supabase | SINGAPORE | 2026-12-13 18:04 UTC | remote | [Apply](https://jaabz.com/jobs/326483-software-engineer-observability-logging-japan-singapore) |
-| Director of Growth Marketing (Remote - LATAM) | viva talent | MEXICO | 2026-12-13 16:17 UTC | remote | [Apply](https://jaabz.com/jobs/326449-marketing-director-remote) |
-| Head of Marketing (SEO & Growth) | viva talent | BRAZIL | 2026-12-13 16:06 UTC | remote | [Apply](https://jaabz.com/jobs/314335-head-of-marketing-seo-growth) |
-| Head of Marketing (Remote) | viva talent | MEXICO | 2026-12-13 16:06 UTC | remote | [Apply](https://jaabz.com/jobs/322657-head-of-marketing-remote) |
-| Product Marketing Manager (Fully Remote) | Haystack | CANADA | 2026-12-13 15:46 UTC | remote | [Apply](https://jaabz.com/jobs/326441-product-marketing-manager) |
-| Senior Backend Software Engineer (AI-Assisted Development) | talenthop | United State | 2026-12-13 14:40 UTC | remote | [Apply](https://jaabz.com/jobs/289042-software-engineer) |
-| DevOps Engineer | KRIMDA | SPAIN | 2026-12-13 14:05 UTC | remote | [Apply](https://jaabz.com/jobs/326400-senior-cloud-native-platform-engineer) |
-| Forward Deployed Engineer (AI/ML, Data, and Software Engineering) - Full-Time | fullstack | BRAZIL | 2026-12-13 12:39 UTC | remote | [Apply](https://jaabz.com/jobs/326381-junior-forward-deployed-ai-engineer-aiml-data-track-remote-latin-america) |
-| Director of Growth Marketing (Remote - LATAM) | viva talent | GUATEMALA | 2026-12-13 12:21 UTC | remote | [Apply](https://jaabz.com/jobs/326376-head-of-marketing) |
-| Senior SEO Specialist (Local & AI Search) - Remote (India) | Mediboost | AUSTRALIA | 2026-12-13 12:20 UTC | remote | [Apply](https://jaabz.com/jobs/326377-senior-seo-specialist-local-seo-ai-search) |
+| Senior Full-Stack Engineer (Backend Focus) - Java/Go - Remote | truelogic (client: leading global news organization) | — | 2026-12-15 03:07 UTC | remote | [Apply](https://jaabz.com/jobs/327508-senior-full-stack-engineer-javago-media) |
+| Senior Full-Stack Engineer (Backend Focus) - Java/Go - Remote | truelogic (staffing agency) | — | 2026-12-15 03:06 UTC | remote | [Apply](https://jaabz.com/jobs/327509-senior-full-stack-engineer-javago-media-mexico) |
+| Senior Full-Stack Engineer (Backend Focus) - Java/Go - Remote | truelogic (staffing agency) | BRAZIL | 2026-12-15 03:05 UTC | remote | [Apply](https://jaabz.com/jobs/327510-senior-full-stack-engineer-javago-media-brazil) |
+| Senior Full-Stack Engineer (Backend Focus) - Java/Go - Remote | truelogic (staffing agency) | — | 2026-12-15 02:59 UTC | remote | [Apply](https://jaabz.com/jobs/327511-senior-full-stack-engineer-javago-media-colombia) |
+| Middle/Senior Product Analyst (AI & Analytics) | Jobgether | MEXICO | 2026-12-15 02:50 UTC | remote | [Apply](https://jaabz.com/jobs/327512-middlesenior-product-analyst) |
+| Middle/Senior Product Analyst (AI & Analytics) | Jobgether | BRAZIL | 2026-12-15 02:49 UTC | remote | [Apply](https://jaabz.com/jobs/327513-middlesenior-product-analyst) |
+| Director, Data Science | AmeriHealth Caritas | United States | 2026-12-15 01:32 UTC | remote | [Apply](https://jaabz.com/jobs/254073-director-data-science) |
+| Remote Staff Software Engineer - Ruby on Rails, React, and AI Integration | CyberCoders | United States | 2026-12-15 00:32 UTC | remote | [Apply](https://jaabz.com/jobs/270023-remote-staff-sw-engineer-150-240k-ruby-rails-agentic-ai) |
+| QA Engineer (Mobile) - Test Automation | BairesDev | MEXICO | 2026-12-14 23:17 UTC | remote | [Apply](https://jaabz.com/jobs/327390-qa-engineer-mobile-remote-work) |
+| Director of Growth Marketing (Remote - LATAM) | viva talent | MEXICO | 2026-12-14 23:00 UTC | remote | [Apply](https://jaabz.com/jobs/327367-head-of-marketing) |
+| QA Analyst (WFH, Full-Time) | talenthop | United States | 2026-12-14 22:56 UTC | remote | [Apply](https://jaabz.com/jobs/315635-qa-analyst-wfh-full-time) |
+| Head of Marketing (Remote) | viva talent | MEXICO | 2026-12-14 22:52 UTC | remote | [Apply](https://jaabz.com/jobs/322657-head-of-marketing-remote) |
+| Middle/Senior Product Analyst (AI-Powered Analytics) | Jobgether | UNITED ARAB EMIRATES | 2026-12-14 22:51 UTC | remote | [Apply](https://jaabz.com/jobs/327365-middlesenior-product-analyst) |
+| Vice President of Product (Marine & Intermodal Rail) | tideworks technology | United States | 2026-12-14 22:41 UTC | remote | [Apply](https://jaabz.com/jobs/327360-vice-president-of-product) |
+| DevOps Engineer (Terraform & Ansible) | BairesDev | BRAZIL | 2026-12-14 22:40 UTC | remote | [Apply](https://jaabz.com/jobs/321954-devops-engineer-terraform-ansible-remote-work) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
