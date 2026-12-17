@@ -44,25 +44,25 @@ Fresh **Remote** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Remote jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-16 17:47** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
+_Auto-updated · UTC **2026-12-17 13:58** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Localization Specialist (Romanian) - Full-time Remote | bingx eu | ROMANIA | 2026-12-16 17:33 UTC | remote | [Apply](https://jaabz.com/jobs/328736-english-romanian-translator) |
-| Manager, Information Security Engineering (Remote, Healthcare) | Jobgether | United States | 2026-12-16 16:54 UTC | remote | [Apply](https://jaabz.com/jobs/328606-manager-information-security-engineering) |
-| Lightning Network & Bitcoin Infrastructure Engineer (Full-time, Remote) | bitrefill | PORTUGAL | 2026-12-16 16:38 UTC | remote | [Apply](https://jaabz.com/jobs/328679-lightning-developer) |
-| Engineering Manager, Data APIs (PostgREST) – Remote | supabase | AUSTRALIA | 2026-12-16 16:00 UTC | remote | [Apply](https://jaabz.com/jobs/328653-engineering-manager-data-api) |
-| Senior Full Stack Developer (Legacy Modernization & AI-Driven Engineering) | anikasystems | United States | 2026-12-16 15:51 UTC | remote | [Apply](https://jaabz.com/jobs/328652-senior-full-stack-developer) |
-| Staff Software Engineer, Browser Automation (Cybersecurity) - Remote | horizon3 | United States | 2026-12-16 15:43 UTC | remote | [Apply](https://jaabz.com/jobs/328645-staff-software-engineer-browser-automation) |
-| Senior Full Stack Software Engineer (Product Engineering) | Jobgether | United States | 2026-12-16 15:37 UTC | remote | [Apply](https://jaabz.com/jobs/328635-senior-software-engineer-product-engineering-full-stack) |
-| Senior Product Owner (Remote, United States) | Jobgether | United States | 2026-12-16 15:30 UTC | remote | [Apply](https://jaabz.com/jobs/328642-sr-product-owner) |
-| Senior Incident Response Analyst – DFIR Team Lead (Cyber Security) | Jobgether | United States | 2026-12-16 15:23 UTC | remote | [Apply](https://jaabz.com/jobs/328626-senior-incident-response-analyst-dfir-team-lead) |
-| Shopify Developer & Conversion Rate Optimization (CRO) Specialist (Remote) | cgk linens | ARGENTINA | 2026-12-16 14:01 UTC | remote | [Apply](https://jaabz.com/jobs/328551-shopify-developer-cro-specialist-for-ecommerce-brand-456) |
-| Growth Marketing Lead (Developer Tools) - Remote | Bitrise | EMEA | 2026-12-16 13:34 UTC | remote | [Apply](https://jaabz.com/jobs/328535-growth-marketing-manager-platform-developer-tools) |
-| Senior PPC / Paid Media Specialist (B2B Tech Marketing) | 42dm | SERBIA | 2026-12-16 13:26 UTC | remote | [Apply](https://jaabz.com/jobs/328533-senior-ppc-paid-media-specialist) |
-| Community Growth Manager (Remote) | ai acquisition | United States | 2026-12-16 13:25 UTC | remote | [Apply](https://jaabz.com/jobs/328534-community-growth-manager) |
-| Analytics Engineer (Data Platform & Semantic Layer) | surfline | UNITED KINGDOM | 2026-12-16 13:12 UTC | remote | [Apply](https://jaabz.com/jobs/328527-senior-analytics-engineer) |
-| Product Marketing Manager, Financial Close and Consolidation (AI-Powered Platform) | Jobgether | CANADA | 2026-12-16 12:50 UTC | remote | [Apply](https://jaabz.com/jobs/328513-product-marketing-manager-financial-close-and-consolidation) |
+| Software Golang Engineer (Kubernetes) | Gcore | POLAND | 2026-12-17 12:12 UTC | remote | [Apply](https://jaabz.com/jobs/316378-software-golang-engineer-kubernetes) |
+| Junior Python Developer (Remote) - KCS iT | KCS iT | PORTUGAL | 2026-12-17 11:29 UTC | remote | [Apply](https://jaabz.com/jobs/109036-python-developer) |
+| VP of People (People Operations) | Haystack | United States | 2026-12-17 09:43 UTC | remote | [Apply](https://jaabz.com/jobs/329326-vice-president-human-resources) |
+| QA Analyst (WFH, Full-Time) | talenthop | United States | 2026-12-17 09:13 UTC | remote | [Apply](https://jaabz.com/jobs/315635-qa-analyst-wfh-full-time) |
+| Senior PPC / Paid Media Specialist (B2B Tech Marketing) | 42dm | ALBANIA | 2026-12-17 09:08 UTC | remote | [Apply](https://jaabz.com/jobs/329313-senior-ppc-paid-media-specialist) |
+| Test Automation Engineer (System of Systems Integration) - Remote | Jobgether | United States | 2026-12-17 08:48 UTC | remote | [Apply](https://jaabz.com/jobs/329307-test-automation-engineer) |
+| Front-End Developer (Fully Remote, UK) | ubiq | UNITED KINGDOM | 2026-12-17 08:09 UTC | remote | [Apply](https://jaabz.com/jobs/329291-frontend-developer) |
+| Infrastructure Engineer (Remote - Global) | Railway | — | 2026-12-17 07:48 UTC | remote | [Apply](https://jaabz.com/jobs/329270-infrastructure-engineer) |
+| Head of Marketing (Growth & Demand Generation) - Remote (LATAM) | viva talent | BRAZIL | 2026-12-17 05:48 UTC | remote | [Apply](https://jaabz.com/jobs/329226-head-of-marketing-seo-growth) |
+| Lead Engineer - Unreal Engine 5 | void interactive | IRELAND | 2026-12-17 04:57 UTC | remote | [Apply](https://jaabz.com/jobs/291309-lead-engineer-unreal) |
+| Senior Technical SEO Developer (Remote) | BairesDev | PERU | 2026-12-17 03:06 UTC | remote | [Apply](https://jaabz.com/jobs/329146-senior-technical-seo-developer-remote-work) |
+| SOC & Incident Response (IR) Analyst – Cyber Security MSSP | hacklabs | AUSTRALIA | 2026-12-17 03:05 UTC | remote | [Apply](https://jaabz.com/jobs/329147-soc-incident-response-analyst-cyber) |
+| Senior Performance Test Engineer (k6/JavaScript) | AgileEngine | POLAND | 2026-12-17 02:57 UTC | remote | [Apply](https://jaabz.com/jobs/329144-senior-performance-test-engineer-id104906) |
+| Senior Performance Marketing Specialist (Mobile App & B2B Lead Generation) - Remote | cropy ai | EUROPEAN UNION | 2026-12-17 02:46 UTC | remote | [Apply](https://jaabz.com/jobs/329138-performance-marketing-specialist) |
+| Senior Machine Learning Engineer (Model Training & Evaluations) - Clinical AI | telepatia ai | COLOMBIA | 2026-12-17 02:39 UTC | remote | [Apply](https://jaabz.com/jobs/329130-senior-machine-learning-engineer-model-training-evals) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
