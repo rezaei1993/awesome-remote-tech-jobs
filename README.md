@@ -44,25 +44,11 @@ Fresh **Remote** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Remote jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-19 12:56** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
+_Auto-updated · UTC **2026-12-20 13:02** · showing **0** of 0 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Director of Data Science | revenuecat | UNITED KINGDOM | 2026-12-19 12:50 UTC | remote | [Apply](https://jaabz.com/jobs/330807-director-of-data-science) |
-| Product Manager - Licensing & Billing Strategy (Remote) | n8n | BOSNIA AND HERZEGOVINA | 2026-12-19 12:50 UTC | remote | [Apply](https://jaabz.com/jobs/331059-senior-product-manager-licensing-billing) |
-| Senior React & TypeScript Engineer (Remote) | BairesDev | PERU | 2026-12-19 12:39 UTC | remote | [Apply](https://jaabz.com/jobs/331051-senior-react-typescript-engineer-remote-work) |
-| Research Engineer - Reinforcement Learning | anthropic | United States | 2026-12-19 12:38 UTC | remote, visa, relocation | [Apply](https://jaabz.com/jobs/148326-research-engineer-machine-learning-reinforcement-learning) |
-| Senior Data Platform Engineer | phantom | United States | 2026-12-19 12:37 UTC | remote | [Apply](https://jaabz.com/jobs/331044-senior-engineer-backend-data-platform) |
-| Senior Laravel Backend Engineer | careerbloc ~ | INDIA | 2026-12-19 12:36 UTC | remote | [Apply](https://jaabz.com/jobs/331045-laravel-team-lead-backened-application-phprest-api) |
-| MLOps Engineer | Intetics | FRANCE | 2026-12-19 12:18 UTC | remote | [Apply](https://jaabz.com/jobs/331032-mlops-engineer-english-and-french) |
-| Senior Elixir & Observability Engineer (Remote) | BairesDev | BRAZIL | 2026-12-19 11:06 UTC | remote | [Apply](https://jaabz.com/jobs/331000-senior-elixir-observability-engineer-remote-work) |
-| Senior Site Reliability Engineer | Camunda | SOUTH AFRICA | 2026-12-19 10:44 UTC | remote | [Apply](https://jaabz.com/jobs/315614-senior-site-reliability-engineer) |
-| Senior Data Platform Architect (AWS) - Remote | BairesDev | MEXICO | 2026-12-19 09:26 UTC | remote | [Apply](https://jaabz.com/jobs/330980-senior-data-platform-architect-aws-remote-work) |
-| Solutions Architect (Remote) - ClickHouse | ClickHouse | GERMANY | 2026-12-19 06:45 UTC | remote | [Apply](https://jaabz.com/jobs/330903-solutions-architect-germany) |
-| Senior Penetration Tester (Cyber Security) - Remote | BairesDev | COLOMBIA | 2026-12-19 05:46 UTC | remote | [Apply](https://jaabz.com/jobs/330894-senior-penetration-tester-remote-work) |
-| Graphic Designer (B2B Specialty Products) - Full-Time Remote | GrowthAssistant | LATIN AMERICA | 2026-12-19 05:24 UTC | remote | [Apply](https://jaabz.com/jobs/330884-graphic-designer-latam-remote) |
-| Senior Penetration Tester (Cyber Security) - Remote | BairesDev | CHILE | 2026-12-19 05:20 UTC | remote | [Apply](https://jaabz.com/jobs/330882-senior-penetration-tester-remote-work) |
-| Senior Penetration Tester (Cyber Security) - 100% Remote | BairesDev | ECUADOR | 2026-12-19 03:45 UTC | remote | [Apply](https://jaabz.com/jobs/330859-senior-penetration-tester-remote-work) |
+| _No matching jobs in today's digest_ | — | — | — | — | [Jaabz](https://jaabz.com) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
