@@ -44,11 +44,25 @@ Fresh **Remote** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Remote jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-21 16:39** · showing **0** of 0 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
+_Auto-updated · UTC **2026-12-22 14:48** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| _No matching jobs in today's digest_ | — | — | — | — | [Jaabz](https://jaabz.com) |
+| Head of Marketing (CIS Region) – Crypto-Poker Growth Lead | CoinPoker | ESTONIA | 2026-12-22 14:38 UTC | remote | [Apply](https://jaabz.com/jobs/333166-regional-head-of-marketing-cis) |
+| Node.js Software Engineer | BairesDev | BRAZIL | 2026-12-22 12:29 UTC | remote | [Apply](https://jaabz.com/jobs/333061-nodejs-software-engineer-remote-work) |
+| Staff Software Engineer (Backend) - Kubernetes & Go | vclusterlabs | EMEA | 2026-12-22 11:41 UTC | remote | [Apply](https://jaabz.com/jobs/333022-staff-software-engineer) |
+| Community Growth Manager (Remote) – AI Acquisition | ai acquisition | United States | 2026-12-22 08:40 UTC | remote | [Apply](https://jaabz.com/jobs/332943-community-growth-manager) |
+| Freelance 2D Digital Artist for Independent Visual Novel Project | mr. sploot studios | United States | 2026-12-22 06:54 UTC | remote | [Apply](https://jaabz.com/jobs/332897-freelance-2d-character-artist-illustrator) |
+| Engineering Manager, ChessKid (Remote) | chess.com | — | 2026-12-22 05:44 UTC | remote | [Apply](https://jaabz.com/jobs/332865-engineering-manager-chesskid) |
+| Senior Data Engineer (Remote) – AI-Native Data Pipelines & Warehousing | lazer technologies | CANADA | 2026-12-22 00:14 UTC | remote | [Apply](https://jaabz.com/jobs/332728-senior-data-engineer-ai) |
+| Co-founder & Head of Product (Personal AI Agent) – Hardware & Software | agentpod | FRANCE | 2026-12-22 00:08 UTC | remote | [Apply](https://jaabz.com/jobs/332721-head-of-product-personal-ai-agent-co-founder) |
+| Frontend Developer (Vue.js) - Remote | BairesDev | PERU | 2026-12-21 21:54 UTC | remote | [Apply](https://jaabz.com/jobs/332643-frontend-developer-vue-remote-work) |
+| WordPress Software Engineer (Full-Time Remote) – Real Estate Tech | AgileEngine | COLOMBIA | 2026-12-21 21:51 UTC | remote | [Apply](https://jaabz.com/jobs/332640-software-engineer) |
+| Test Automation Engineer (Appium) – Remote | BairesDev | BRAZIL | 2026-12-21 20:31 UTC | remote | [Apply](https://jaabz.com/jobs/332606-test-automation-engineer-appium-remote-work) |
+| Data Architect (Remote) – Design and Govern Data Strategy with Medallion Architecture | BairesDev | BRAZIL | 2026-12-21 20:27 UTC | remote | [Apply](https://jaabz.com/jobs/332600-data-architect-remote-work) |
+| Data Science & AI-Driven SEO Analyst (Fully Remote, Visa Sponsorship Available) | discovered labs | IRELAND | 2026-12-21 20:25 UTC | remote, visa | [Apply](https://jaabz.com/jobs/332595-seo-and-data-analyst-a45k) |
+| Cross-Platform Mobile Developer (Flutter) - Remote | BairesDev | LATIN AMERICA | 2026-12-21 20:14 UTC | remote | [Apply](https://jaabz.com/jobs/332588-cross-platform-mobile-developer-flutter-remote-work) |
+| Data Engineer (DynamoDB & AWS) – Remote | BairesDev | BRAZIL | 2026-12-21 20:14 UTC | remote | [Apply](https://jaabz.com/jobs/332583-data-engineer-dynamodb-aws-remote-work) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
