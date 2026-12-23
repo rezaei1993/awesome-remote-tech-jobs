@@ -44,25 +44,25 @@ Fresh **Remote** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Remote jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-22 14:48** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
+_Auto-updated · UTC **2026-12-23 14:39** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Head of Marketing (CIS Region) – Crypto-Poker Growth Lead | CoinPoker | ESTONIA | 2026-12-22 14:38 UTC | remote | [Apply](https://jaabz.com/jobs/333166-regional-head-of-marketing-cis) |
-| Node.js Software Engineer | BairesDev | BRAZIL | 2026-12-22 12:29 UTC | remote | [Apply](https://jaabz.com/jobs/333061-nodejs-software-engineer-remote-work) |
-| Staff Software Engineer (Backend) - Kubernetes & Go | vclusterlabs | EMEA | 2026-12-22 11:41 UTC | remote | [Apply](https://jaabz.com/jobs/333022-staff-software-engineer) |
-| Community Growth Manager (Remote) – AI Acquisition | ai acquisition | United States | 2026-12-22 08:40 UTC | remote | [Apply](https://jaabz.com/jobs/332943-community-growth-manager) |
-| Freelance 2D Digital Artist for Independent Visual Novel Project | mr. sploot studios | United States | 2026-12-22 06:54 UTC | remote | [Apply](https://jaabz.com/jobs/332897-freelance-2d-character-artist-illustrator) |
-| Engineering Manager, ChessKid (Remote) | chess.com | — | 2026-12-22 05:44 UTC | remote | [Apply](https://jaabz.com/jobs/332865-engineering-manager-chesskid) |
-| Senior Data Engineer (Remote) – AI-Native Data Pipelines & Warehousing | lazer technologies | CANADA | 2026-12-22 00:14 UTC | remote | [Apply](https://jaabz.com/jobs/332728-senior-data-engineer-ai) |
-| Co-founder & Head of Product (Personal AI Agent) – Hardware & Software | agentpod | FRANCE | 2026-12-22 00:08 UTC | remote | [Apply](https://jaabz.com/jobs/332721-head-of-product-personal-ai-agent-co-founder) |
-| Frontend Developer (Vue.js) - Remote | BairesDev | PERU | 2026-12-21 21:54 UTC | remote | [Apply](https://jaabz.com/jobs/332643-frontend-developer-vue-remote-work) |
-| WordPress Software Engineer (Full-Time Remote) – Real Estate Tech | AgileEngine | COLOMBIA | 2026-12-21 21:51 UTC | remote | [Apply](https://jaabz.com/jobs/332640-software-engineer) |
-| Test Automation Engineer (Appium) – Remote | BairesDev | BRAZIL | 2026-12-21 20:31 UTC | remote | [Apply](https://jaabz.com/jobs/332606-test-automation-engineer-appium-remote-work) |
-| Data Architect (Remote) – Design and Govern Data Strategy with Medallion Architecture | BairesDev | BRAZIL | 2026-12-21 20:27 UTC | remote | [Apply](https://jaabz.com/jobs/332600-data-architect-remote-work) |
-| Data Science & AI-Driven SEO Analyst (Fully Remote, Visa Sponsorship Available) | discovered labs | IRELAND | 2026-12-21 20:25 UTC | remote, visa | [Apply](https://jaabz.com/jobs/332595-seo-and-data-analyst-a45k) |
-| Cross-Platform Mobile Developer (Flutter) - Remote | BairesDev | LATIN AMERICA | 2026-12-21 20:14 UTC | remote | [Apply](https://jaabz.com/jobs/332588-cross-platform-mobile-developer-flutter-remote-work) |
-| Data Engineer (DynamoDB & AWS) – Remote | BairesDev | BRAZIL | 2026-12-21 20:14 UTC | remote | [Apply](https://jaabz.com/jobs/332583-data-engineer-dynamodb-aws-remote-work) |
+| Senior React Native Developer (Remote) – Blockchain Wallet Innovation | trust-wallet | — | 2026-12-23 14:30 UTC | remote | [Apply](https://jaabz.com/jobs/334165-senior-mobile-engineer-react-native) |
+| Storage Engineer | Railway | — | 2026-12-23 14:30 UTC | remote | [Apply](https://jaabz.com/jobs/334163-senior-platform-engineer-storage) |
+| Experienced .NET/Blazor Developer – 3-Month Contract (Fully Remote) | utilities organization (client of viqu it recruitment) | UNITED KINGDOM | 2026-12-23 14:05 UTC | remote | [Apply](https://jaabz.com/jobs/334149-software-developer) |
+| Senior IT Recruiter (C-Level Executive Headhunter) - Remote | BairesDev | BOLIVIA | 2026-12-23 13:20 UTC | remote | [Apply](https://jaabz.com/jobs/334142-senior-it-recruiter-remote-work-ref311411) |
+| Test Automation Engineer (Appium) | BairesDev | BRAZIL | 2026-12-23 13:16 UTC | remote | [Apply](https://jaabz.com/jobs/334140-test-automation-engineer-appium-remote-work-ref299685) |
+| Performance and Automated Testing Lead – Contact Center Modernization | talenthop | United States | 2026-12-23 13:08 UTC | remote | [Apply](https://jaabz.com/jobs/334127-performance-and-automated-testing-lead) |
+| SDET – Performance & API Testing (JMeter, Postman) | BairesDev | BRAZIL | 2026-12-23 13:05 UTC | remote | [Apply](https://jaabz.com/jobs/334125-sdet-jmeter-postman-remote-work-ref311643) |
+| Senior Software Engineer | kong | ITALY | 2026-12-23 12:48 UTC | remote | [Apply](https://jaabz.com/jobs/334109-senior-software-engineer-kubernetes) |
+| HRIS Analyst (Workday) - Remote | Jobgether | — | 2026-12-23 11:02 UTC | remote | [Apply](https://jaabz.com/jobs/334035-hris-analyst-workday) |
+| Machine Learning Engineer (Entry Level) | hiredbuddy | UNITED ARAB EMIRATES | 2026-12-23 10:59 UTC | remote | [Apply](https://jaabz.com/jobs/334032-machine-learning-engineer) |
+| QA Engineer (Mobile) - Remote | BairesDev | MEXICO | 2026-12-23 10:59 UTC | remote | [Apply](https://jaabz.com/jobs/334033-qa-engineer-mobile-remote-work) |
+| Shopify Developer & CRO Specialist | cgk linens | United States | 2026-12-23 10:57 UTC | remote | [Apply](https://jaabz.com/jobs/334027-shopify-developer-cro-specialist-for-ecommerce-brand-456) |
+| Unified Support Engineer | CloudLinux | ARGENTINA | 2026-12-23 10:35 UTC | remote | [Apply](https://jaabz.com/jobs/334004-unified-support-engineer-cet-latam-remote-work) |
+| Senior Node.js, TypeScript & AWS Backend Engineer | BairesDev | — | 2026-12-23 09:00 UTC | remote | [Apply](https://jaabz.com/jobs/333965-senior-node-typescript-aws-engineer-remote-work-ref308859) |
+| Head of Product Engineering (Build System) – AI-Native Platform Leadership | CareMaster | AUSTRALIA | 2026-12-23 08:28 UTC | remote | [Apply](https://jaabz.com/jobs/333943-head-of-product-engineering-remote) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
