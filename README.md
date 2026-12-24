@@ -44,25 +44,25 @@ Fresh **Remote** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Remote jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-23 14:39** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
+_Auto-updated · UTC **2026-12-24 14:39** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Senior React Native Developer (Remote) – Blockchain Wallet Innovation | trust-wallet | — | 2026-12-23 14:30 UTC | remote | [Apply](https://jaabz.com/jobs/334165-senior-mobile-engineer-react-native) |
-| Storage Engineer | Railway | — | 2026-12-23 14:30 UTC | remote | [Apply](https://jaabz.com/jobs/334163-senior-platform-engineer-storage) |
-| Experienced .NET/Blazor Developer – 3-Month Contract (Fully Remote) | utilities organization (client of viqu it recruitment) | UNITED KINGDOM | 2026-12-23 14:05 UTC | remote | [Apply](https://jaabz.com/jobs/334149-software-developer) |
-| Senior IT Recruiter (C-Level Executive Headhunter) - Remote | BairesDev | BOLIVIA | 2026-12-23 13:20 UTC | remote | [Apply](https://jaabz.com/jobs/334142-senior-it-recruiter-remote-work-ref311411) |
-| Test Automation Engineer (Appium) | BairesDev | BRAZIL | 2026-12-23 13:16 UTC | remote | [Apply](https://jaabz.com/jobs/334140-test-automation-engineer-appium-remote-work-ref299685) |
-| Performance and Automated Testing Lead – Contact Center Modernization | talenthop | United States | 2026-12-23 13:08 UTC | remote | [Apply](https://jaabz.com/jobs/334127-performance-and-automated-testing-lead) |
-| SDET – Performance & API Testing (JMeter, Postman) | BairesDev | BRAZIL | 2026-12-23 13:05 UTC | remote | [Apply](https://jaabz.com/jobs/334125-sdet-jmeter-postman-remote-work-ref311643) |
-| Senior Software Engineer | kong | ITALY | 2026-12-23 12:48 UTC | remote | [Apply](https://jaabz.com/jobs/334109-senior-software-engineer-kubernetes) |
-| HRIS Analyst (Workday) - Remote | Jobgether | — | 2026-12-23 11:02 UTC | remote | [Apply](https://jaabz.com/jobs/334035-hris-analyst-workday) |
-| Machine Learning Engineer (Entry Level) | hiredbuddy | UNITED ARAB EMIRATES | 2026-12-23 10:59 UTC | remote | [Apply](https://jaabz.com/jobs/334032-machine-learning-engineer) |
-| QA Engineer (Mobile) - Remote | BairesDev | MEXICO | 2026-12-23 10:59 UTC | remote | [Apply](https://jaabz.com/jobs/334033-qa-engineer-mobile-remote-work) |
-| Shopify Developer & CRO Specialist | cgk linens | United States | 2026-12-23 10:57 UTC | remote | [Apply](https://jaabz.com/jobs/334027-shopify-developer-cro-specialist-for-ecommerce-brand-456) |
-| Unified Support Engineer | CloudLinux | ARGENTINA | 2026-12-23 10:35 UTC | remote | [Apply](https://jaabz.com/jobs/334004-unified-support-engineer-cet-latam-remote-work) |
-| Senior Node.js, TypeScript & AWS Backend Engineer | BairesDev | — | 2026-12-23 09:00 UTC | remote | [Apply](https://jaabz.com/jobs/333965-senior-node-typescript-aws-engineer-remote-work-ref308859) |
-| Head of Product Engineering (Build System) – AI-Native Platform Leadership | CareMaster | AUSTRALIA | 2026-12-23 08:28 UTC | remote | [Apply](https://jaabz.com/jobs/333943-head-of-product-engineering-remote) |
+| Senior Data Engineer (Databricks) – AI-Ready Data Platforms | fullstack | United States | 2026-12-24 13:57 UTC | remote | [Apply](https://jaabz.com/jobs/335031-senior-data-engineer-databricks-remote-usa) |
+| Full-Time Software Engineer, Web & Marketing (Remote - United States) | crewlia | United States | 2026-12-24 13:47 UTC | remote | [Apply](https://jaabz.com/jobs/335016-web-and-marketing-software-engineer-remote) |
+| Senior Digital Marketing Manager | talenthop | United States | 2026-12-24 11:45 UTC | remote | [Apply](https://jaabz.com/jobs/334946-senior-digital-marketing-manager) |
+| Azure Databricks Data Engineer (Remote, Mid-Senior Level) | zorba ai | INDIA | 2026-12-24 11:35 UTC | remote | [Apply](https://jaabz.com/jobs/334920-azure-data-bricks-engineer-data-bricks-certified-5yrs) |
+| IT Operations Engineer | crewlia | UNITED ARAB EMIRATES | 2026-12-24 10:10 UTC | remote | [Apply](https://jaabz.com/jobs/334870-it-operations-engineer) |
+| PHP Full Stack Developer | BairesDev | CHILE | 2026-12-24 09:46 UTC | remote | [Apply](https://jaabz.com/jobs/334855-php-full-stack-developer-remote-work) |
+| GPU Programmer Software Engineer | xperteez technology | — | 2026-12-24 09:43 UTC | remote | [Apply](https://jaabz.com/jobs/334851-gpu-programming-software-engineer) |
+| Senior Cloud Security Engineer (AWS) | Jobgether | United States | 2026-12-24 08:35 UTC | remote | [Apply](https://jaabz.com/jobs/334828-senior-cloud-security-engineer) |
+| Shopify Expert - Remote (Brazil) | Jobgether | BRAZIL | 2026-12-24 08:35 UTC | remote | [Apply](https://jaabz.com/jobs/334827-shopify-expert) |
+| Entry-Level PHP Developer at Hiredbuddy | hiredbuddy | United States | 2026-12-24 08:04 UTC | remote | [Apply](https://jaabz.com/jobs/334815-php-developer) |
+| Frontend Engineer, Marketing Websites (Remote - US) | crewlia | United States | 2026-12-24 06:40 UTC | remote | [Apply](https://jaabz.com/jobs/334791-software-engineer-web-marketing) |
+| Senior Software Engineer (Testing & Automation) - Contract, Fully Remote | 360dialog gmbh | ROMANIA | 2026-12-24 06:09 UTC | remote | [Apply](https://jaabz.com/jobs/334771-junior-software-engineer) |
+| Senior Product Manager - Partner Experience (Fintech, Remote) | Jobgether | INDIA | 2026-12-24 05:53 UTC | remote | [Apply](https://jaabz.com/jobs/334740-senior-product-manager-partner-experience) |
+| Senior Cisco UC Infrastructure Engineer (Remote Contract) | Jobgether | United States | 2026-12-24 05:53 UTC | remote | [Apply](https://jaabz.com/jobs/334729-senior-cisco-uc-infrastructure-engineer) |
+| Machine Learning Engineer, Cybersecurity Applications | Jobgether | United States | 2026-12-24 05:53 UTC | remote | [Apply](https://jaabz.com/jobs/334717-machine-learning-engineer) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
