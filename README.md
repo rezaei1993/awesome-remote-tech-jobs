@@ -44,25 +44,11 @@ Fresh **Remote** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Remote jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-24 14:39** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
+_Auto-updated · UTC **2026-12-25 14:31** · showing **0** of 0 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Senior Data Engineer (Databricks) – AI-Ready Data Platforms | fullstack | United States | 2026-12-24 13:57 UTC | remote | [Apply](https://jaabz.com/jobs/335031-senior-data-engineer-databricks-remote-usa) |
-| Full-Time Software Engineer, Web & Marketing (Remote - United States) | crewlia | United States | 2026-12-24 13:47 UTC | remote | [Apply](https://jaabz.com/jobs/335016-web-and-marketing-software-engineer-remote) |
-| Senior Digital Marketing Manager | talenthop | United States | 2026-12-24 11:45 UTC | remote | [Apply](https://jaabz.com/jobs/334946-senior-digital-marketing-manager) |
-| Azure Databricks Data Engineer (Remote, Mid-Senior Level) | zorba ai | INDIA | 2026-12-24 11:35 UTC | remote | [Apply](https://jaabz.com/jobs/334920-azure-data-bricks-engineer-data-bricks-certified-5yrs) |
-| IT Operations Engineer | crewlia | UNITED ARAB EMIRATES | 2026-12-24 10:10 UTC | remote | [Apply](https://jaabz.com/jobs/334870-it-operations-engineer) |
-| PHP Full Stack Developer | BairesDev | CHILE | 2026-12-24 09:46 UTC | remote | [Apply](https://jaabz.com/jobs/334855-php-full-stack-developer-remote-work) |
-| GPU Programmer Software Engineer | xperteez technology | — | 2026-12-24 09:43 UTC | remote | [Apply](https://jaabz.com/jobs/334851-gpu-programming-software-engineer) |
-| Senior Cloud Security Engineer (AWS) | Jobgether | United States | 2026-12-24 08:35 UTC | remote | [Apply](https://jaabz.com/jobs/334828-senior-cloud-security-engineer) |
-| Shopify Expert - Remote (Brazil) | Jobgether | BRAZIL | 2026-12-24 08:35 UTC | remote | [Apply](https://jaabz.com/jobs/334827-shopify-expert) |
-| Entry-Level PHP Developer at Hiredbuddy | hiredbuddy | United States | 2026-12-24 08:04 UTC | remote | [Apply](https://jaabz.com/jobs/334815-php-developer) |
-| Frontend Engineer, Marketing Websites (Remote - US) | crewlia | United States | 2026-12-24 06:40 UTC | remote | [Apply](https://jaabz.com/jobs/334791-software-engineer-web-marketing) |
-| Senior Software Engineer (Testing & Automation) - Contract, Fully Remote | 360dialog gmbh | ROMANIA | 2026-12-24 06:09 UTC | remote | [Apply](https://jaabz.com/jobs/334771-junior-software-engineer) |
-| Senior Product Manager - Partner Experience (Fintech, Remote) | Jobgether | INDIA | 2026-12-24 05:53 UTC | remote | [Apply](https://jaabz.com/jobs/334740-senior-product-manager-partner-experience) |
-| Senior Cisco UC Infrastructure Engineer (Remote Contract) | Jobgether | United States | 2026-12-24 05:53 UTC | remote | [Apply](https://jaabz.com/jobs/334729-senior-cisco-uc-infrastructure-engineer) |
-| Machine Learning Engineer, Cybersecurity Applications | Jobgether | United States | 2026-12-24 05:53 UTC | remote | [Apply](https://jaabz.com/jobs/334717-machine-learning-engineer) |
+| _No matching jobs in today's digest_ | — | — | — | — | [Jaabz](https://jaabz.com) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
