@@ -44,11 +44,25 @@ Fresh **Remote** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Remote jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-25 14:31** · showing **0** of 0 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
+_Auto-updated · UTC **2026-12-26 13:58** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| _No matching jobs in today's digest_ | — | — | — | — | [Jaabz](https://jaabz.com) |
+| Senior Brand Designer (Remote, Full-Time) | Databento | United States | 2026-12-26 12:02 UTC | remote | [Apply](https://jaabz.com/jobs/336068-brand-designer-sr) |
+| React/React Native Developer Internship (Fully Remote) | jobs | — | 2026-12-26 11:40 UTC | remote | [Apply](https://jaabz.com/jobs/336041-react-react-native-developer-intern) |
+| Cybersecurity Challenge Developer (Remote) - AI Training Data Creation | evallabs | INDIA | 2026-12-26 08:30 UTC | remote | [Apply](https://jaabz.com/jobs/335991-remote-cybersecurity-engineerresearcher-competitive-salary) |
+| Platform/API Engineer (JavaScript/TypeScript) - Full-Stack Development | Databento | United States | 2026-12-26 06:29 UTC | remote | [Apply](https://jaabz.com/jobs/335961-software-engineer-jstypescript) |
+| Senior Product Manager – Mobile Experience (iOS/Android) at Quo | quo | United States | 2026-12-26 06:16 UTC | remote | [Apply](https://jaabz.com/jobs/335956-senior-product-manager-mobile) |
+| Product Security Engineer (Remote) | supabase | — | 2026-12-26 05:58 UTC | remote | [Apply](https://jaabz.com/jobs/335947-product-security-engineer) |
+| Python Developer | BairesDev | — | 2026-12-26 01:01 UTC | remote | [Apply](https://jaabz.com/jobs/335897-python-developer-remote-work) |
+| HR Manager (Remote) – Privacy Technology Company | talenthop | United States | 2026-12-26 00:20 UTC | remote | [Apply](https://jaabz.com/jobs/335891-hr-manager) |
+| Engineering Manager (Full-time, Remote) – Carwow | Carwow | UNITED KINGDOM | 2026-12-25 23:54 UTC | remote | [Apply](https://jaabz.com/jobs/335875-technical-engineering-manager) |
+| Senior Business Intelligence Analyst (Remote) | BairesDev | URUGUAY | 2026-12-25 19:20 UTC | remote | [Apply](https://jaabz.com/jobs/335804-senior-business-intelligence-analyst-remote-work) |
+| Unity Game Developer (Remote) | BairesDev | BRAZIL | 2026-12-25 18:48 UTC | remote | [Apply](https://jaabz.com/jobs/335774-unity-developer-remote-work) |
+| Senior Full-Stack Engineer: TypeScript & Python | stack builders | — | 2026-12-25 18:16 UTC | remote | [Apply](https://jaabz.com/jobs/335760-remote-contractor-senior-software-engineer-typescript-python-data-pipelines) |
+| Software Engineer | BairesDev | — | 2026-12-25 18:16 UTC | remote | [Apply](https://jaabz.com/jobs/335761-junior-javascript-developer-remote-work) |
+| Forward-Deployed Engineer (German Speaking) | otera | GERMANY | 2026-12-25 17:30 UTC | remote | [Apply](https://jaabz.com/jobs/335750-forward-deployed-engineer-german-speaker-fmd-remote-europe) |
+| Senior Product Designer, Patient Journey | medvidi | SERBIA | 2026-12-25 17:10 UTC | remote | [Apply](https://jaabz.com/jobs/335738-seniorstaff-product-designer-core-track) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
