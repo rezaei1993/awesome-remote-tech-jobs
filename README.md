@@ -44,25 +44,25 @@ Fresh **Remote** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Remote jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-27 14:14** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
+_Auto-updated · UTC **2026-12-28 17:30** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Content Marketing Manager (AI & HR Tech Focus) – Remote | fama | United States | 2026-12-27 11:18 UTC | remote | [Apply](https://jaabz.com/jobs/336453-content-marketing-manager) |
-| Social Media Manager (Remote) – Content Creation & Growth Strategy | zaidi creative studio | PAKISTAN | 2026-12-27 07:47 UTC | remote | [Apply](https://jaabz.com/jobs/336397-social-media-manager-100-remote-zaidi-creative-studio) |
-| Unified Support Engineer (Linux & AI-Focused) – Remote | CloudLinux | ARGENTINA | 2026-12-27 06:39 UTC | remote | [Apply](https://jaabz.com/jobs/336384-unified-support-engineer-cet-latam-remote-work) |
-| Senior Product Manager, AI Agent Tools (B2B SaaS) | Constructor | United States | 2026-12-27 06:39 UTC | remote | [Apply](https://jaabz.com/jobs/336380-senior-product-manager-agent-tools) |
-| Content Marketing Manager (Remote, AI & SEO Focused) | Haystack | United States | 2026-12-26 22:15 UTC | remote | [Apply](https://jaabz.com/jobs/336293-content-manager) |
-| Volunteer Full-Stack Developer (React, Kotlin, Python) – In the Light Accountability Platform | in the light | — | 2026-12-26 21:52 UTC | remote | [Apply](https://jaabz.com/jobs/336291-volunteer-full-stack-software-engineer) |
-| QA Engineer – Mainframe Modernization (AWS Migration) | zensar | INDIA | 2026-12-26 21:27 UTC | remote | [Apply](https://jaabz.com/jobs/336276-qa-engineer-mainframe) |
-| Mainframe Migration and Modernization Engineer (z/OS to AWS) | zensar | INDIA | 2026-12-26 21:27 UTC | remote | [Apply](https://jaabz.com/jobs/336278-mainframe-system-engineer) |
-| Senior Software Engineer (Java Backend) – Global Payments Infrastructure | Paymentology | — | 2026-12-26 20:02 UTC | remote | [Apply](https://jaabz.com/jobs/336256-senior-software-engineer) |
-| Remote Marketing Specialist – Pediatric Care Company (Lifecycle/CRM Marketing) | Haystack | United States | 2026-12-26 14:19 UTC | remote | [Apply](https://jaabz.com/jobs/336142-marketing-specialist) |
-| Senior Brand Designer (Remote, Full-Time) | Databento | United States | 2026-12-26 12:02 UTC | remote | [Apply](https://jaabz.com/jobs/336068-brand-designer-sr) |
-| React/React Native Developer Internship (Fully Remote) | jobs | — | 2026-12-26 11:40 UTC | remote | [Apply](https://jaabz.com/jobs/336041-react-react-native-developer-intern) |
-| Cybersecurity Challenge Developer (Remote) - AI Training Data Creation | evallabs | INDIA | 2026-12-26 08:30 UTC | remote | [Apply](https://jaabz.com/jobs/335991-remote-cybersecurity-engineerresearcher-competitive-salary) |
-| Platform/API Engineer (JavaScript/TypeScript) - Full-Stack Development | Databento | United States | 2026-12-26 06:29 UTC | remote | [Apply](https://jaabz.com/jobs/335961-software-engineer-jstypescript) |
-| Senior Product Manager – Mobile Experience (iOS/Android) at Quo | quo | United States | 2026-12-26 06:16 UTC | remote | [Apply](https://jaabz.com/jobs/335956-senior-product-manager-mobile) |
+| Backend Engineer with AI and Security Focus (Fully Remote) | portal | PORTUGAL | 2026-12-28 17:23 UTC | remote | [Apply](https://jaabz.com/jobs/337157-back-end-ai-software-engineer) |
+| Senior Performance Marketing Manager – SEA, Google Ads & AI Advertising (International, Remote) | hurra.com™ | EMEA | 2026-12-28 16:19 UTC | remote | [Apply](https://jaabz.com/jobs/337135-international-l-senior-performance-marketing-manager-l-sea-google-ads-ai-advertising-l-german-english-remote-100) |
+| API & UI Test Automation Engineer (Remote, Full-Time) | BairesDev | ARGENTINA | 2026-12-28 14:33 UTC | remote | [Apply](https://jaabz.com/jobs/337066-api-ui-test-automation-engineer-remote-work) |
+| Data Architect (Remote) – Medallion Architecture & Data Governance | BairesDev | BRAZIL | 2026-12-28 14:30 UTC | remote | [Apply](https://jaabz.com/jobs/337057-data-architect-remote-work) |
+| Business Intelligence Engineer (Remote) | BairesDev | ECUADOR | 2026-12-28 14:27 UTC | remote | [Apply](https://jaabz.com/jobs/337054-bi-engineer-remote-work) |
+| Data Engineer (AWS Glue & Redshift) - Remote | BairesDev | — | 2026-12-28 14:27 UTC | remote | [Apply](https://jaabz.com/jobs/337052-data-engineer-aws-glue-redshift-remote-work) |
+| Analytics Engineer (Power BI & Microsoft Fabric) - Remote | BairesDev | BRAZIL | 2026-12-28 14:27 UTC | remote | [Apply](https://jaabz.com/jobs/337053-analytics-engineer-power-bi-microsoft-fabric-remote-work) |
+| BI Developer (Remote) – Transform Data into Strategic Insights | BairesDev | MEXICO | 2026-12-28 14:27 UTC | remote | [Apply](https://jaabz.com/jobs/337048-bi-developer-remote-work) |
+| BI Developer (Power BI & Power Platform) - Remote | BairesDev | CHILE | 2026-12-28 14:27 UTC | remote | [Apply](https://jaabz.com/jobs/337046-bi-developer-power-bi-power-platform-remote-work) |
+| Android Engineer (Kotlin & Jetpack Compose) - Remote | BairesDev | DOMINICAN REPUBLIC | 2026-12-28 14:21 UTC | remote | [Apply](https://jaabz.com/jobs/337036-android-engineer-kotlin-jetpack-compose-remote-work) |
+| Semi-Senior UI Designer (R&D) - Remote | BairesDev | BRAZIL | 2026-12-28 14:16 UTC | remote | [Apply](https://jaabz.com/jobs/337030-semi-senior-ui-designer-rd-remote-work) |
+| Medior Sitecore Developer (Remote) | qloron private limited | INDIA | 2026-12-28 14:03 UTC | remote | [Apply](https://jaabz.com/jobs/337019-dot-net-developer) |
+| Android Engineer (Kotlin & Jetpack Compose) - Remote | BairesDev | PERU | 2026-12-28 14:00 UTC | remote | [Apply](https://jaabz.com/jobs/337011-android-engineer-kotlin-jetpack-compose-remote-work) |
+| Senior Android Engineer (Kotlin + BLE) - Remote | BairesDev | BRAZIL | 2026-12-28 14:00 UTC | remote | [Apply](https://jaabz.com/jobs/337013-android-kotlin-senior-engineer-remote-work) |
+| Backend Engineer (Node.js + JavaScript) - Data-Intensive Applications | BairesDev | MEXICO | 2026-12-28 13:58 UTC | remote | [Apply](https://jaabz.com/jobs/337009-backend-engineer-nodejs-javascript-remote-work) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
