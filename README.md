@@ -44,25 +44,25 @@ Fresh **Remote** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Remote jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-28 17:30** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
+_Auto-updated · UTC **2026-12-29 15:37** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Backend Engineer with AI and Security Focus (Fully Remote) | portal | PORTUGAL | 2026-12-28 17:23 UTC | remote | [Apply](https://jaabz.com/jobs/337157-back-end-ai-software-engineer) |
-| Senior Performance Marketing Manager – SEA, Google Ads & AI Advertising (International, Remote) | hurra.com™ | EMEA | 2026-12-28 16:19 UTC | remote | [Apply](https://jaabz.com/jobs/337135-international-l-senior-performance-marketing-manager-l-sea-google-ads-ai-advertising-l-german-english-remote-100) |
-| API & UI Test Automation Engineer (Remote, Full-Time) | BairesDev | ARGENTINA | 2026-12-28 14:33 UTC | remote | [Apply](https://jaabz.com/jobs/337066-api-ui-test-automation-engineer-remote-work) |
-| Data Architect (Remote) – Medallion Architecture & Data Governance | BairesDev | BRAZIL | 2026-12-28 14:30 UTC | remote | [Apply](https://jaabz.com/jobs/337057-data-architect-remote-work) |
-| Business Intelligence Engineer (Remote) | BairesDev | ECUADOR | 2026-12-28 14:27 UTC | remote | [Apply](https://jaabz.com/jobs/337054-bi-engineer-remote-work) |
-| Data Engineer (AWS Glue & Redshift) - Remote | BairesDev | — | 2026-12-28 14:27 UTC | remote | [Apply](https://jaabz.com/jobs/337052-data-engineer-aws-glue-redshift-remote-work) |
-| Analytics Engineer (Power BI & Microsoft Fabric) - Remote | BairesDev | BRAZIL | 2026-12-28 14:27 UTC | remote | [Apply](https://jaabz.com/jobs/337053-analytics-engineer-power-bi-microsoft-fabric-remote-work) |
-| BI Developer (Remote) – Transform Data into Strategic Insights | BairesDev | MEXICO | 2026-12-28 14:27 UTC | remote | [Apply](https://jaabz.com/jobs/337048-bi-developer-remote-work) |
-| BI Developer (Power BI & Power Platform) - Remote | BairesDev | CHILE | 2026-12-28 14:27 UTC | remote | [Apply](https://jaabz.com/jobs/337046-bi-developer-power-bi-power-platform-remote-work) |
-| Android Engineer (Kotlin & Jetpack Compose) - Remote | BairesDev | DOMINICAN REPUBLIC | 2026-12-28 14:21 UTC | remote | [Apply](https://jaabz.com/jobs/337036-android-engineer-kotlin-jetpack-compose-remote-work) |
-| Semi-Senior UI Designer (R&D) - Remote | BairesDev | BRAZIL | 2026-12-28 14:16 UTC | remote | [Apply](https://jaabz.com/jobs/337030-semi-senior-ui-designer-rd-remote-work) |
-| Medior Sitecore Developer (Remote) | qloron private limited | INDIA | 2026-12-28 14:03 UTC | remote | [Apply](https://jaabz.com/jobs/337019-dot-net-developer) |
-| Android Engineer (Kotlin & Jetpack Compose) - Remote | BairesDev | PERU | 2026-12-28 14:00 UTC | remote | [Apply](https://jaabz.com/jobs/337011-android-engineer-kotlin-jetpack-compose-remote-work) |
-| Senior Android Engineer (Kotlin + BLE) - Remote | BairesDev | BRAZIL | 2026-12-28 14:00 UTC | remote | [Apply](https://jaabz.com/jobs/337013-android-kotlin-senior-engineer-remote-work) |
-| Backend Engineer (Node.js + JavaScript) - Data-Intensive Applications | BairesDev | MEXICO | 2026-12-28 13:58 UTC | remote | [Apply](https://jaabz.com/jobs/337009-backend-engineer-nodejs-javascript-remote-work) |
+| Staff Growth Manager, New Products (Remote) – Annuities Re-engagement & Marketing Strategy | talenthop | United States | 2026-12-29 14:03 UTC | remote | [Apply](https://jaabz.com/jobs/337779-staff-growth-manager-new-products) |
+| Content Marketing Manager (AI & Compliance Focus) – Fully Remote | talenthop | United States | 2026-12-29 14:03 UTC | remote | [Apply](https://jaabz.com/jobs/337777-content-marketing-manager) |
+| Data Engineer (Databricks & PySpark) – Team Augmentation or Product Development | fullstack | United States | 2026-12-29 13:40 UTC | remote | [Apply](https://jaabz.com/jobs/337748-data-engineer-databricks-pyspark-remote-usa) |
+| Backend Engineer (Java) - Remote | BairesDev | PERU | 2026-12-29 13:37 UTC | remote | [Apply](https://jaabz.com/jobs/337746-backend-engineer-java-remote-work) |
+| Community Growth Manager (Remote) – AI Acquisition | ai acquisition | United States | 2026-12-29 10:31 UTC | remote | [Apply](https://jaabz.com/jobs/337651-community-growth-manager) |
+| Senior Backend Engineer (PHP/Laravel) – Remote | juno | United States | 2026-12-29 10:14 UTC | remote | [Apply](https://jaabz.com/jobs/337624-php-developer) |
+| Product Manager – Lifecycle & AI-Driven Customer Growth (Remote) | mailerlite | KYRGYZSTAN | 2026-12-29 09:57 UTC | remote | [Apply](https://jaabz.com/jobs/337612-product-manager) |
+| Embedded Linux Security Engineer (Remote) | BairesDev | BRAZIL | 2026-12-29 08:55 UTC | remote | [Apply](https://jaabz.com/jobs/337586-embedded-linux-security-engineer-remote-work) |
+| Junior/Mid-Level React Developer (Remote) | BairesDev | MEXICO | 2026-12-29 08:29 UTC | remote | [Apply](https://jaabz.com/jobs/337571-juniormidlevel-react-developer-remote-work) |
+| QA Engineer – Core Team (Backend/Enterprise Software Testing) | partner company (not jobgether) | NETHERLANDS | 2026-12-29 07:15 UTC | remote | [Apply](https://jaabz.com/jobs/337542-qa-engineer-core-team) |
+| New Hire Training Program Manager | tempus ai, inc. | — | 2026-12-29 06:25 UTC | remote | [Apply](https://jaabz.com/jobs/337509-commercial-learning-development-program-manager-clinical-account-associate-caa) |
+| Chief Marketing Officer (CMO) | maverick hr consulting | United States | 2026-12-29 06:14 UTC | remote | [Apply](https://jaabz.com/jobs/337494-chief-marketing-officer) |
+| Senior Frontend Developer (React/TypeScript) – Remote | zexter | SPAIN | 2026-12-29 04:30 UTC | remote | [Apply](https://jaabz.com/jobs/337455-senior-frontend-developer) |
+| Staff Product Engineer (AI-Driven Initiative Lead) – LawnStarter | LawnStarter | — | 2026-12-29 03:55 UTC | remote | [Apply](https://jaabz.com/jobs/337447-staff-software-engineer-product) |
+| Post-Quantum Cryptography Engineer | Valiant Solutions | United States | 2026-12-29 03:16 UTC | remote | [Apply](https://jaabz.com/jobs/337442-cryptography-engineer) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
