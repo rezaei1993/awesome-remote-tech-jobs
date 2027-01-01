@@ -44,25 +44,25 @@ Fresh **Remote** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Remote jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-31 15:04** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
+_Auto-updated · UTC **2027-01-01 15:36** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Remote hub](https://jaabz.com/jobs/remote)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
+| Senior Software Engineer - Observability Migration | Darwoft | — | 2027-01-01 15:10 UTC | remote | [Apply](https://jaabz.com/jobs/339218-software-engineer) |
+| Junior Performance Marketer (B2B Contract, Worldwide Remote) – AI Consumer Marketing | vaes consultancy (collaborating with jcr) and a fast-growing consumer ai company | — | 2026-12-31 20:50 UTC | remote | [Apply](https://jaabz.com/jobs/338992-english-midsenior-ai-llm-engineer-work-from-home-anywhere-in-europe) |
+| Contract Data Engineer (API & Database Specialist) – 100% Remote | Mindlance | United States | 2026-12-31 20:22 UTC | remote | [Apply](https://jaabz.com/jobs/338938-data-engineer-ii) |
+| Android Developer (Kotlin & Agentic AI) - Remote | BairesDev | COLOMBIA | 2026-12-31 17:27 UTC | remote | [Apply](https://jaabz.com/jobs/338816-android-developer-kotlin-agentic-ai-remote-work-ref309444) |
+| Security Engineer (First Dedicated Role) – SaaS Platform Security | Zipline | United States | 2026-12-31 15:29 UTC | remote | [Apply](https://jaabz.com/jobs/338795-senior-security-engineer) |
 | Backend Engineer – Core Payment Systems (Java, Kafka, MySQL) | velafi | CHINA | 2026-12-31 14:34 UTC | remote | [Apply](https://jaabz.com/jobs/338783-senior-treasury-backend-engineer) |
 | Fraud and AML Solutions Engineer (Remote) | oscilar | BRAZIL | 2026-12-31 13:41 UTC | remote | [Apply](https://jaabz.com/jobs/338776-product-solutions-engineer) |
 | Senior Software Engineer (AI-Powered Financial Services Platforms) – Remote UK | Aveni | UNITED KINGDOM | 2026-12-31 05:42 UTC | remote | [Apply](https://jaabz.com/jobs/338717-senior-software-engineer) |
 | Systems Engineer (Rust) - Remote | BairesDev | COLOMBIA | 2026-12-31 05:24 UTC | remote | [Apply](https://jaabz.com/jobs/338705-systems-engineer-rust-remote-work-ref290393) |
-| Frontend Engineer, Marketing Websites (Remote - US) | crewlia | United States | 2026-12-31 05:24 UTC | remote | [Apply](https://jaabz.com/jobs/338706-software-engineer-web-marketing) |
 | Go Software Engineer (Remote) - Backend & Microservices | BairesDev | PERU | 2026-12-31 05:10 UTC | remote | [Apply](https://jaabz.com/jobs/338703-software-engineer-go-remote-work-ref308542) |
 | Backend Developer (Ruby on Rails & Elasticsearch) - Remote | BairesDev | NICARAGUA | 2026-12-31 05:08 UTC | remote | [Apply](https://jaabz.com/jobs/338699-backend-developer-ruby-on-rails-elasticsearch-remote-work-ref309460) |
 | Backend Engineer (Microservices & Chargebee) - Remote | BairesDev | CHILE | 2026-12-31 05:08 UTC | remote | [Apply](https://jaabz.com/jobs/338700-backend-engineer-microservices-chargebee-remote-work-ref309458) |
 | Remote Software Developer Network Membership | Proxify | — | 2026-12-31 03:26 UTC | remote | [Apply](https://jaabz.com/jobs/338623-senior-data-engineer-pyspark-amp-cloud-data-platforms) |
 | Engineering Manager, Chessable | chess.com | — | 2026-12-31 03:20 UTC | remote | [Apply](https://jaabz.com/jobs/338621-engineering-manager-chessable) |
 | Android Developer (Dagger 2) | BairesDev | COLOMBIA | 2026-12-31 01:51 UTC | remote | [Apply](https://jaabz.com/jobs/338591-android-developer-dagger-2-remote-work-ref309446) |
-| OCI Engineer | BairesDev | BRAZIL | 2026-12-30 23:54 UTC | remote | [Apply](https://jaabz.com/jobs/338566-oci-engineer-remote-work-ref308658) |
-| Digital PR & SEO Specialist (Remote) | notibly | United States | 2026-12-30 22:42 UTC | remote | [Apply](https://jaabz.com/jobs/338542-digital-pr-seoaeo-specialist) |
-| Remote Associate Forward Deployed Engineer (Data Operations) | crewlia | BRAZIL | 2026-12-30 20:31 UTC | remote | [Apply](https://jaabz.com/jobs/338509-associate-forward-deployed-engineer-afde-remote) |
-| Network Automation Engineer (Remote) - Python, Ansible, and Network Programmability | BairesDev | LATIN AMERICA | 2026-12-30 20:31 UTC | remote | [Apply](https://jaabz.com/jobs/338510-network-automation-engineer-remote-work-ref295201) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 

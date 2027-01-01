@@ -1,16 +1,20 @@
 # Daily Remote Tech Jobs from Jaabz
 
-_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2026-12-31 15:04**_
+_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2027-01-01 15:36**_
 
 Browse more: [Remote hub](https://jaabz.com/jobs/remote)
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
+| Senior Software Engineer - Observability Migration | Darwoft | — | 2027-01-01 15:10 UTC | remote | [Apply](https://jaabz.com/jobs/339218-software-engineer) |
+| Junior Performance Marketer (B2B Contract, Worldwide Remote) – AI Consumer Marketing | vaes consultancy (collaborating with jcr) and a fast-growing consumer ai company | — | 2026-12-31 20:50 UTC | remote | [Apply](https://jaabz.com/jobs/338992-english-midsenior-ai-llm-engineer-work-from-home-anywhere-in-europe) |
+| Contract Data Engineer (API & Database Specialist) – 100% Remote | Mindlance | United States | 2026-12-31 20:22 UTC | remote | [Apply](https://jaabz.com/jobs/338938-data-engineer-ii) |
+| Android Developer (Kotlin & Agentic AI) - Remote | BairesDev | COLOMBIA | 2026-12-31 17:27 UTC | remote | [Apply](https://jaabz.com/jobs/338816-android-developer-kotlin-agentic-ai-remote-work-ref309444) |
+| Security Engineer (First Dedicated Role) – SaaS Platform Security | Zipline | United States | 2026-12-31 15:29 UTC | remote | [Apply](https://jaabz.com/jobs/338795-senior-security-engineer) |
 | Backend Engineer – Core Payment Systems (Java, Kafka, MySQL) | velafi | CHINA | 2026-12-31 14:34 UTC | remote | [Apply](https://jaabz.com/jobs/338783-senior-treasury-backend-engineer) |
 | Fraud and AML Solutions Engineer (Remote) | oscilar | BRAZIL | 2026-12-31 13:41 UTC | remote | [Apply](https://jaabz.com/jobs/338776-product-solutions-engineer) |
 | Senior Software Engineer (AI-Powered Financial Services Platforms) – Remote UK | Aveni | UNITED KINGDOM | 2026-12-31 05:42 UTC | remote | [Apply](https://jaabz.com/jobs/338717-senior-software-engineer) |
 | Systems Engineer (Rust) - Remote | BairesDev | COLOMBIA | 2026-12-31 05:24 UTC | remote | [Apply](https://jaabz.com/jobs/338705-systems-engineer-rust-remote-work-ref290393) |
-| Frontend Engineer, Marketing Websites (Remote - US) | crewlia | United States | 2026-12-31 05:24 UTC | remote | [Apply](https://jaabz.com/jobs/338706-software-engineer-web-marketing) |
 | Go Software Engineer (Remote) - Backend & Microservices | BairesDev | PERU | 2026-12-31 05:10 UTC | remote | [Apply](https://jaabz.com/jobs/338703-software-engineer-go-remote-work-ref308542) |
 | Backend Developer (Ruby on Rails & Elasticsearch) - Remote | BairesDev | NICARAGUA | 2026-12-31 05:08 UTC | remote | [Apply](https://jaabz.com/jobs/338699-backend-developer-ruby-on-rails-elasticsearch-remote-work-ref309460) |
 | Backend Engineer (Microservices & Chargebee) - Remote | BairesDev | CHILE | 2026-12-31 05:08 UTC | remote | [Apply](https://jaabz.com/jobs/338700-backend-engineer-microservices-chargebee-remote-work-ref309458) |
@@ -77,10 +81,6 @@ Browse more: [Remote hub](https://jaabz.com/jobs/remote)
 | Senior Frontend Developer (React/TypeScript) – Remote | zexter | SPAIN | 2026-12-29 04:30 UTC | remote | [Apply](https://jaabz.com/jobs/337455-senior-frontend-developer) |
 | Staff Product Engineer (AI-Driven Initiative Lead) – LawnStarter | LawnStarter | — | 2026-12-29 03:55 UTC | remote | [Apply](https://jaabz.com/jobs/337447-staff-software-engineer-product) |
 | Post-Quantum Cryptography Engineer | Valiant Solutions | United States | 2026-12-29 03:16 UTC | remote | [Apply](https://jaabz.com/jobs/337442-cryptography-engineer) |
-| Data Scientist (AI Evaluation & Training) | alignerr corp. | AUSTRALIA | 2026-12-29 02:34 UTC | remote | [Apply](https://jaabz.com/jobs/337419-data-scientist-masters) |
-| Marketing & Content Lead (Legal & Accounting Industry) | ladders | United States | 2026-12-28 21:07 UTC | remote | [Apply](https://jaabz.com/jobs/337306-marketing-content-lead) |
-| Analytics Engineer (Remote) – Data Modeling & SQL Optimization | BairesDev | PERU | 2026-12-28 21:05 UTC | remote | [Apply](https://jaabz.com/jobs/337303-analytics-engineer-remote-work) |
-| Technical Support Engineer (Django & Vue.js) - Remote | BairesDev | — | 2026-12-28 20:58 UTC | remote | [Apply](https://jaabz.com/jobs/337297-technical-support-engineer-django-vuejs-remote-work) |
 
 ## About this file
 
