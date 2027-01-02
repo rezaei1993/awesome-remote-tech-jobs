@@ -1,11 +1,23 @@
 # Daily Remote Tech Jobs from Jaabz
 
-_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2027-01-01 15:36**_
+_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2027-01-02 14:15**_
 
 Browse more: [Remote hub](https://jaabz.com/jobs/remote)
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
+| Mechanical CAD Design Expert (Contract) – AI Systems Development | micro1 | ETHIOPIA | 2027-01-02 13:36 UTC | remote | [Apply](https://jaabz.com/jobs/339637-mechanical-cad-design-expert) |
+| Computational Mathematician (Lean 4) – Contract Role | micro1 | ETHIOPIA | 2027-01-02 13:36 UTC | remote | [Apply](https://jaabz.com/jobs/339638-computational-mathematician-lean-4) |
+| Senior Machine Learning Engineer (Contract, Remote) | micro1 | ETHIOPIA | 2027-01-02 13:36 UTC | remote | [Apply](https://jaabz.com/jobs/339639-ml-engineer) |
+| Software Developer Intern (FinTech) – Remote, Project-Based | zetheta algorithms private limited | — | 2027-01-02 12:54 UTC | remote | [Apply](https://jaabz.com/jobs/339558-software-engineer) |
+| Content Marketing Manager (Remote, AI & SEO Focused) | Haystack | United States | 2027-01-02 05:30 UTC | remote | [Apply](https://jaabz.com/jobs/339472-content-manager) |
+| Graphic Designer (2D Illustration) – Mobile Poker Game (Solarpunk Aesthetic) | ilogos game studios | United States | 2027-01-01 23:25 UTC | remote | [Apply](https://jaabz.com/jobs/339408-graphic-designer) |
+| Technical Artist / Blender Python Developer / Three.js Developer (Fully Remote) | evallabs | INDIA | 2027-01-01 19:06 UTC | remote | [Apply](https://jaabz.com/jobs/339347-remote-technical-artistblender-devthreejs-dev) |
+| Senior Backend Engineer (Remote in Japan) – Distributed Systems Architect | Spotted | JAPAN | 2027-01-01 17:21 UTC | remote | [Apply](https://jaabz.com/jobs/339307-asenior-backend-engineeraglobal-team) |
+| Performance Marketing Analyst | Sprinto | — | 2027-01-01 16:02 UTC | remote | [Apply](https://jaabz.com/jobs/339281-performance-marketing-analyst) |
+| Remote DevOps Engineer | cloudkettle inc | CANADA | 2027-01-01 15:44 UTC | remote | [Apply](https://jaabz.com/jobs/339266-salesforce-revenue-cloud-architect) |
+| Remote DevOps Engineer | cloudkettle inc | CANADA | 2027-01-01 15:44 UTC | remote | [Apply](https://jaabz.com/jobs/339265-salesforce-industries-cloud-architect-remote) |
+| Remote Programmer | seitenbau gmbh | GERMANY | 2027-01-01 15:41 UTC | remote | [Apply](https://jaabz.com/jobs/339254-c-net-developer-mwd-konstanz-berlin-oder-remote) |
 | Senior Software Engineer - Observability Migration | Darwoft | — | 2027-01-01 15:10 UTC | remote | [Apply](https://jaabz.com/jobs/339218-software-engineer) |
 | Junior Performance Marketer (B2B Contract, Worldwide Remote) – AI Consumer Marketing | vaes consultancy (collaborating with jcr) and a fast-growing consumer ai company | — | 2026-12-31 20:50 UTC | remote | [Apply](https://jaabz.com/jobs/338992-english-midsenior-ai-llm-engineer-work-from-home-anywhere-in-europe) |
 | Contract Data Engineer (API & Database Specialist) – 100% Remote | Mindlance | United States | 2026-12-31 20:22 UTC | remote | [Apply](https://jaabz.com/jobs/338938-data-engineer-ii) |
@@ -69,18 +81,6 @@ Browse more: [Remote hub](https://jaabz.com/jobs/remote)
 | Staff Growth Manager, New Products (Remote) – Annuities Re-engagement & Marketing Strategy | talenthop | United States | 2026-12-29 14:03 UTC | remote | [Apply](https://jaabz.com/jobs/337779-staff-growth-manager-new-products) |
 | Content Marketing Manager (AI & Compliance Focus) – Fully Remote | talenthop | United States | 2026-12-29 14:03 UTC | remote | [Apply](https://jaabz.com/jobs/337777-content-marketing-manager) |
 | Data Engineer (Databricks & PySpark) – Team Augmentation or Product Development | fullstack | United States | 2026-12-29 13:40 UTC | remote | [Apply](https://jaabz.com/jobs/337748-data-engineer-databricks-pyspark-remote-usa) |
-| Backend Engineer (Java) - Remote | BairesDev | PERU | 2026-12-29 13:37 UTC | remote | [Apply](https://jaabz.com/jobs/337746-backend-engineer-java-remote-work) |
-| Community Growth Manager (Remote) – AI Acquisition | ai acquisition | United States | 2026-12-29 10:31 UTC | remote | [Apply](https://jaabz.com/jobs/337651-community-growth-manager) |
-| Senior Backend Engineer (PHP/Laravel) – Remote | juno | United States | 2026-12-29 10:14 UTC | remote | [Apply](https://jaabz.com/jobs/337624-php-developer) |
-| Product Manager – Lifecycle & AI-Driven Customer Growth (Remote) | mailerlite | KYRGYZSTAN | 2026-12-29 09:57 UTC | remote | [Apply](https://jaabz.com/jobs/337612-product-manager) |
-| Embedded Linux Security Engineer (Remote) | BairesDev | BRAZIL | 2026-12-29 08:55 UTC | remote | [Apply](https://jaabz.com/jobs/337586-embedded-linux-security-engineer-remote-work) |
-| Junior/Mid-Level React Developer (Remote) | BairesDev | MEXICO | 2026-12-29 08:29 UTC | remote | [Apply](https://jaabz.com/jobs/337571-juniormidlevel-react-developer-remote-work) |
-| QA Engineer – Core Team (Backend/Enterprise Software Testing) | partner company (not jobgether) | NETHERLANDS | 2026-12-29 07:15 UTC | remote | [Apply](https://jaabz.com/jobs/337542-qa-engineer-core-team) |
-| New Hire Training Program Manager | tempus ai, inc. | — | 2026-12-29 06:25 UTC | remote | [Apply](https://jaabz.com/jobs/337509-commercial-learning-development-program-manager-clinical-account-associate-caa) |
-| Chief Marketing Officer (CMO) | maverick hr consulting | United States | 2026-12-29 06:14 UTC | remote | [Apply](https://jaabz.com/jobs/337494-chief-marketing-officer) |
-| Senior Frontend Developer (React/TypeScript) – Remote | zexter | SPAIN | 2026-12-29 04:30 UTC | remote | [Apply](https://jaabz.com/jobs/337455-senior-frontend-developer) |
-| Staff Product Engineer (AI-Driven Initiative Lead) – LawnStarter | LawnStarter | — | 2026-12-29 03:55 UTC | remote | [Apply](https://jaabz.com/jobs/337447-staff-software-engineer-product) |
-| Post-Quantum Cryptography Engineer | Valiant Solutions | United States | 2026-12-29 03:16 UTC | remote | [Apply](https://jaabz.com/jobs/337442-cryptography-engineer) |
 
 ## About this file
 
